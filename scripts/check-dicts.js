@@ -111,9 +111,11 @@ entries.forEach((entry) => {
 
 /** The meanings that the English dictionaries give each word. */
 const meanings = new Map()
-listEnglishDictionaries().forEach(({ url }) =>
-  readWords(url).forEach(({ name, trans }) => meanings.set(name, (meanings.get(name) ?? new Set()).add(meaningKey(trans)))),
-)
+entries
+  .filter(({ id, language }) => language === 'en' || id === 'coder')
+  .forEach(({ url }) =>
+    readWords(url).forEach(({ name, trans }) => meanings.set(name, (meanings.get(name) ?? new Set()).add(meaningKey(trans)))),
+  )
 
 /** Whether the sentence has the word, found as src/utils/exampleWord.ts finds it. */
 const hasWord = (sentence, form) => {

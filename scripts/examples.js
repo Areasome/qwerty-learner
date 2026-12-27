@@ -26,6 +26,13 @@ const PHRASE_DICT_IDS = new Set([
   'health-clinic-fitness',
   'global-media-idioms',
   'security-devsecops-arch',
+  'ai-llm-agent',
+  'modern-fullstack-cloud',
+  'cet-phrases',
+  'kaoyan-phrases',
+  'ielts-phrases',
+  'senior-phrases',
+  'junior-phrases',
 ])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')

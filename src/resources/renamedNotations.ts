@@ -313,6 +313,7 @@ const japanese009: RenamedNotation[] = [
   ['sensengetsu', '先々(さきざき)月(つき)', 'sensengetsu', '先々月(せんせんげつ)'],
   ['sensenshuu', '先々(さきざき)週(しゅう)', 'sensenshuu', '先々週(せんせんしゅう)'],
   ['betsubetsu', '別(べつ)々', 'betsubetsu', '別々(べつべつ)'],
+  ['nidoto', 'ニ度(ど)と', 'nidoto', '二度(ど)と'],
 ]
 
 /**
