@@ -59,6 +59,13 @@
       ],
       "en": "Our CPA dropped after we improved the ad targeting.",
       "zh": "优化广告定向后，我们的每次获客行动成本下降了。"
+    },
+    {
+      "for": [
+        "单次获客成本；单次行动成本"
+      ],
+      "en": "The campaign kept CPA below fifteen dollars throughout the holiday season.",
+      "zh": "整个节日旺季，该广告系列都把单次获客成本控制在15美元以下。"
     }
   ],
   "Cox": [
@@ -522,6 +529,13 @@
       ],
       "en": "The company will absorb the cost of the repairs.",
       "zh": "修理费用将由公司承担。"
+    },
+    {
+      "for": [
+        "v. 兼并； 担负； 吸收； 吸引…的注意； 把…并入"
+      ],
+      "en": "The parent company plans to absorb the smaller firm next year.",
+      "zh": "母公司计划明年兼并这家较小的公司。"
     }
   ],
   "absorbed": [
@@ -784,6 +798,13 @@
       ],
       "en": "The company announced its acquisition of a smaller rival.",
       "zh": "该公司宣布收购一家规模较小的竞争对手。"
+    },
+    {
+      "for": [
+        "n. 收购；获得，取得"
+      ],
+      "en": "The company announced its acquisition of a smaller rival last week.",
+      "zh": "该公司上周宣布收购一家规模较小的竞争对手。"
     }
   ],
   "acquisitive": [
@@ -1143,6 +1164,13 @@
       "en": "Our school adopted a new system for grading homework.",
       "zh": "我们学校采用了一套新的作业批改制度。",
       "form": "adopted"
+    },
+    {
+      "for": [
+        "v. 收养； 采取， 采纳， 采用； 正式通过， 批准"
+      ],
+      "en": "The board voted to adopt a new pricing policy next year.",
+      "zh": "董事会投票决定明年采用新的定价政策。"
     }
   ],
   "adoration": [
@@ -1605,6 +1633,13 @@
       ],
       "en": "Proper memory alignment of struct fields can improve access speed.",
       "zh": "结构体字段进行恰当的内存对齐可以提高访问速度。"
+    },
+    {
+      "for": [
+        "共识；方向一致"
+      ],
+      "en": "Early alignment between marketing and product saved us weeks of rework.",
+      "zh": "市场与产品团队尽早达成共识，为我们省下了数周返工时间。"
     }
   ],
   "alkylate": [
@@ -1642,6 +1677,13 @@
       ],
       "en": "Each traveler has a duty-free allowance of two bottles of wine.",
       "zh": "每位旅客有两瓶葡萄酒的免税额度。"
+    },
+    {
+      "for": [
+        "专项津贴；额度"
+      ],
+      "en": "A housing allowance is available for overseas assignments.",
+      "zh": "外派岗位可享受住房津贴。"
     }
   ],
   "allure": [
@@ -1988,6 +2030,13 @@
       ],
       "en": "Check the appendix at the back of the book for the answers.",
       "zh": "答案请查看书后的附录。"
+    },
+    {
+      "for": [
+        "n. 附录；阑尾；附加物复 数: appendices"
+      ],
+      "en": "The full sales figures are listed in the appendix of our report.",
+      "zh": "完整的销售数据列在我们报告的附录中。"
     }
   ],
   "appetite": [
@@ -2047,6 +2096,13 @@
       "en": "Our house appreciated by twenty percent in five years.",
       "zh": "我们家的房子五年里增值了百分之二十。",
       "form": "appreciated"
+    },
+    {
+      "for": [
+        "vi. 增值；v. 重视；为…表示感激；意识到"
+      ],
+      "en": "Property in this district is expected to appreciate over the next decade.",
+      "zh": "预计未来十年这一地区的房产将会增值。"
     }
   ],
   "appreciation": [
@@ -2495,6 +2551,13 @@
       ],
       "en": "The assignment statement stores the result in a local variable.",
       "zh": "赋值语句把结果保存到局部变量中。"
+    },
+    {
+      "for": [
+        "作业；课业任务"
+      ],
+      "en": "The written assignment for this course is due next Monday.",
+      "zh": "这门课的书面作业下周一截止提交。"
     }
   ],
   "associate": [
@@ -2586,6 +2649,13 @@
       ],
       "en": "Her assumption of the director's duties went very smoothly.",
       "zh": "她接手主任职责的过程非常顺利。"
+    },
+    {
+      "for": [
+        "前提假定"
+      ],
+      "en": "The analysis rests on the assumption that participants answered every question honestly.",
+      "zh": "该分析基于一个前提假定：参与者如实回答了每个问题。"
     }
   ],
   "asterisk": [
@@ -2869,6 +2939,13 @@
       "en": "The local authorities closed the road because of the flood.",
       "zh": "由于洪水，当地政府部门封闭了这条路。",
       "form": "authorities"
+    },
+    {
+      "for": [
+        "n. 权力，当权"
+      ],
+      "en": "The manager has the authority to approve expenses under $5,000.",
+      "zh": "经理有权批准五千美元以下的开支。"
     }
   ],
   "auto": [
@@ -3105,6 +3182,13 @@
       ],
       "en": "The project got strong financial backing from the city.",
       "zh": "这个项目得到了市里的大力资助。"
+    },
+    {
+      "for": [
+        "n. 支持；资助；后盾；衬背"
+      ],
+      "en": "The new venture has strong financial backing from several major investors.",
+      "zh": "这家新企业得到了几位大投资者的有力资金支持。"
     }
   ],
   "backlog": [
@@ -3114,6 +3198,20 @@
       ],
       "en": "The team added the new feature request to the product backlog.",
       "zh": "团队把这项新功能需求加入了产品待办列表。"
+    },
+    {
+      "for": [
+        "积压订单；未交付订单"
+      ],
+      "en": "The manufacturer reported a record backlog of unfilled orders this quarter.",
+      "zh": "该制造商报告称，本季度未交付订单积压量创下纪录。"
+    },
+    {
+      "for": [
+        "待办清单；积压工作"
+      ],
+      "en": "The support team cleared a backlog of 300 tickets within a week.",
+      "zh": "客服团队一周内清完了三百张积压工单。"
     }
   ],
   "backup": [
@@ -3594,6 +3692,20 @@
       ],
       "en": "Each bearer carried a heavy load up the mountain.",
       "zh": "每个搬运工都背着沉重的货物上山。"
+    },
+    {
+      "for": [
+        "n. 持有人， 持票人"
+      ],
+      "en": "The bank will pay the bearer of this cheque on demand.",
+      "zh": "银行将在持票人要求时兑付这张支票。"
+    },
+    {
+      "for": [
+        "n. 持票人；承木；托架；送信人；搬运工人"
+      ],
+      "en": "The bank will pay the bearer of this cheque on demand.",
+      "zh": "银行将在持票人要求时兑付这张支票。"
     }
   ],
   "bearing": [
@@ -3697,6 +3809,13 @@
       ],
       "en": "Add the import statement at the beginning of the file.",
       "zh": "在文件开头添加导入语句。"
+    },
+    {
+      "for": [
+        "n. 开始； 起源， 起因； 早期， 萌芽阶段"
+      ],
+      "en": "Sales were weak at the beginning of the financial year.",
+      "zh": "财政年度开始时，销售表现疲软。"
     }
   ],
   "begrudge": [
@@ -4290,6 +4409,13 @@
       ],
       "en": "The missing API key is the main blocker for our release.",
       "zh": "缺少接口密钥是我们发布版本的主要卡点。"
+    },
+    {
+      "for": [
+        "阻碍进展的问题"
+      ],
+      "en": "Missing legal approval was the only blocker preventing our release.",
+      "zh": "缺少法务批准是阻止我们发布的唯一障碍。"
     }
   ],
   "blossom": [
@@ -4492,6 +4618,20 @@
       ],
       "en": "The two clans sealed a bond of alliance with a solemn oath.",
       "zh": "两个氏族郑重起誓，缔结了同盟之约。"
+    },
+    {
+      "for": [
+        "n. 纽带，联系；债券；契约；粘合剂；v. 使结合，粘合；建立关系；为…作保"
+      ],
+      "en": "The company issued a five-year bond to finance its expansion.",
+      "zh": "该公司发行了五年期债券，为扩张筹集资金。"
+    },
+    {
+      "for": [
+        "v. 黏合， 结合；n. 联结，联系；黏结剂，黏合剂；公债，债券；契约，合同"
+      ],
+      "en": "Investors regard this government bond as a very safe investment.",
+      "zh": "投资者认为这种公债是非常安全的投资。"
     }
   ],
   "boo": [
@@ -4522,6 +4662,13 @@
       "en": "The police booked him for speeding on the highway.",
       "zh": "警察因为他在高速上超速，把他记录在案。",
       "form": "booked"
+    },
+    {
+      "for": [
+        "n. 书，书籍；v. 预订，预购，预约"
+      ],
+      "en": "Please book a meeting room for our client on Friday.",
+      "zh": "请为我们的客户预订周五的一间会议室。"
     }
   ],
   "booking": [
@@ -4765,6 +4912,13 @@
       ],
       "en": "Create a new branch before you fix the bug.",
       "zh": "修复缺陷之前，先创建一个新分支。"
+    },
+    {
+      "for": [
+        "v. 分离； 分岔；n. 树枝，枝；分部，分号，分公司；分科，分支；支流，支线"
+      ],
+      "en": "Our bank will open a new branch downtown next month.",
+      "zh": "我们银行下个月将在市中心开设一家新分行。"
     }
   ],
   "brand": [
@@ -5059,6 +5213,13 @@
       ],
       "en": "She had a large bruise on her arm after the fall.",
       "zh": "摔倒后，她的胳膊上青了一大块。"
+    },
+    {
+      "for": [
+        "瘀伤；青肿"
+      ],
+      "en": "The fall left a large purple bruise on his left knee.",
+      "zh": "这一跤在他左膝上留下了一大块紫色瘀伤。"
     }
   ],
   "brush": [
@@ -5837,6 +5998,13 @@
       ],
       "en": "Heavy snow caused the cancellation of dozens of flights.",
       "zh": "大雪导致数十个航班取消。"
+    },
+    {
+      "for": [
+        "取消预约"
+      ],
+      "en": "The clinic charges a fee for any cancellation within 24 hours.",
+      "zh": "如果在24小时内取消预约，诊所会收取费用。"
     }
   ],
   "canned": [
@@ -5892,6 +6060,13 @@
       ],
       "en": "The company needs more capital to build a new factory.",
       "zh": "公司需要更多资金来建一座新工厂。"
+    },
+    {
+      "for": [
+        "adj. 大写的； 可处死刑的；n. 首都，首府；资本，资金；大写字母"
+      ],
+      "en": "The company needs more capital to expand its overseas operations.",
+      "zh": "公司需要更多资金来拓展海外业务。"
     }
   ],
   "capitalize": [
@@ -5902,6 +6077,13 @@
       ],
       "en": "The company tried to capitalize on the popular trend.",
       "zh": "这家公司想利用这股流行趋势。"
+    },
+    {
+      "for": [
+        "vi. 利用； 积累资本；v. 用大写字母书写；资本化；从…中获利"
+      ],
+      "en": "The firm hopes to capitalize on growing demand in Asia.",
+      "zh": "这家公司希望从亚洲日益增长的需求中获利。"
     }
   ],
   "capsule": [
@@ -6440,6 +6622,13 @@
       ],
       "en": "Several scientists have begun to challenge the findings of the study.",
       "zh": "几位科学家已开始质疑这项研究的结论。"
+    },
+    {
+      "for": [
+        "挑战；难题"
+      ],
+      "en": "Collecting reliable data remains a major challenge for researchers in this field.",
+      "zh": "收集可靠数据仍是该领域研究者面临的一大难题。"
     }
   ],
   "champion": [
@@ -6465,6 +6654,13 @@
       ],
       "en": "He is a champion of clean energy.",
       "zh": "他是清洁能源的拥护者。"
+    },
+    {
+      "for": [
+        "大力倡导；拥护者"
+      ],
+      "en": "I volunteered to champion accessibility standards across all product teams.",
+      "zh": "我主动请缨，在各产品团队中大力推广无障碍标准。"
     }
   ],
   "chance": [
@@ -6702,6 +6898,13 @@
       ],
       "en": "There is no extra charge for home delivery.",
       "zh": "送货上门不另收费。"
+    },
+    {
+      "for": [
+        "v. 收费， 要价； 冲锋， 向前冲；n. 价钱，费用；管理，照管；控告，指责；电荷，充电，负荷；v. 索，要…支付；控告，指责；使充电，使充满"
+      ],
+      "en": "The hotel does not charge extra for using the meeting room.",
+      "zh": "使用会议室，酒店不另外收费。"
     }
   ],
   "charm": [
@@ -6846,6 +7049,13 @@
       ],
       "en": "Patients must complete check-in at the front desk before seeing a doctor.",
       "zh": "患者就诊前必须在前台办理挂号登记。"
+    },
+    {
+      "for": [
+        "定期跟进会"
+      ],
+      "en": "We hold a monthly check-in to discuss progress and remove blockers.",
+      "zh": "我们每月碰一次头，讨论进展并清除障碍。"
     }
   ],
   "checker": [
@@ -6956,6 +7166,13 @@
       ],
       "en": "He used a chisel to chip small pieces off the stone.",
       "zh": "他用凿子从石头上凿下小碎片。"
+    },
+    {
+      "for": [
+        "v. 削下， 凿下；n. 碎片；芯片；瑕疵"
+      ],
+      "en": "The new phone uses a faster chip made in Taiwan.",
+      "zh": "这款新手机使用了一块台湾制造的更快的芯片。"
     }
   ],
   "chop": [
@@ -7017,6 +7234,13 @@
       "en": "The sea churned under the dark clouds.",
       "zh": "乌云下，海面翻滚着。",
       "form": "churned"
+    },
+    {
+      "for": [
+        "客户流失"
+      ],
+      "en": "Flexible delivery intervals cut churn among our subscription box members.",
+      "zh": "灵活的配送周期减少了订阅礼盒会员的退订流失。"
     }
   ],
   "circle": [
@@ -7497,6 +7721,13 @@
       ],
       "en": "The closing minutes of the match were very exciting.",
       "zh": "比赛的最后几分钟非常精彩。"
+    },
+    {
+      "for": [
+        "adj. 结束的；收盘的；n. 结束；关闭"
+      ],
+      "en": "The closing price of the shares rose sharply today.",
+      "zh": "今天该股票的收盘价大幅上涨。"
     }
   ],
   "clot": [
@@ -7571,6 +7802,13 @@
       ],
       "en": "Our seats are in the last coach of the train.",
       "zh": "我们的座位在火车的最后一节车厢。"
+    },
+    {
+      "for": [
+        "辅导；培训教练"
+      ],
+      "en": "I coach new managers on how to run difficult conversations.",
+      "zh": "我辅导新任经理如何应对棘手的谈话。"
     }
   ],
   "coax": [
@@ -7935,6 +8173,13 @@
       ],
       "en": "The city will commission a local artist to paint a mural.",
       "zh": "市政府将委托一位本地艺术家创作一幅壁画。"
+    },
+    {
+      "for": [
+        "销售提成；佣金"
+      ],
+      "en": "Sales representatives earn commission on every renewed contract.",
+      "zh": "销售代表每续签一份合同都能拿提成。"
     }
   ],
   "commit": [
@@ -8064,6 +8309,13 @@
       ],
       "en": "The lawyer presented a compelling argument that convinced the jury.",
       "zh": "这位律师提出了令人信服的论证，说服了陪审团。"
+    },
+    {
+      "for": [
+        "有说服力的；引人入胜的"
+      ],
+      "en": "A compelling story connects the numbers to real customer pain.",
+      "zh": "打动人的叙述能把数字与客户的真实痛点联系起来。"
     }
   ],
   "competing": [
@@ -8287,6 +8539,13 @@
       ],
       "en": "Weak passwords can seriously compromise the security of your personal data.",
       "zh": "弱密码会严重危及个人数据的安全。"
+    },
+    {
+      "for": [
+        "妥协；折中方案"
+      ],
+      "en": "Both departments accepted a compromise that protected the launch date.",
+      "zh": "两个部门接受了一个能保住发布日期的折中方案。"
     }
   ],
   "con": [
@@ -8869,6 +9128,20 @@
       ],
       "en": "The leader worked for the consolidation of his divided party.",
       "zh": "这位领导人努力让分裂的政党团结起来。"
+    },
+    {
+      "for": [
+        "行业整合；盘整"
+      ],
+      "en": "A wave of consolidation has left only three major airlines in the market.",
+      "zh": "一波行业整合过后，市场上只剩下三家大型航空公司。"
+    },
+    {
+      "for": [
+        "拼货；集运"
+      ],
+      "en": "Cargo consolidation from three factories reduced our export expenses.",
+      "zh": "把三家工厂的货物集中拼运，降低了我们的出口费用。"
     }
   ],
   "consonant": [
@@ -10883,6 +11156,13 @@
       ],
       "en": "The accountant entered the amount as a debit.",
       "zh": "会计把这笔金额记入了借方。"
+    },
+    {
+      "for": [
+        "借方；记入借方"
+      ],
+      "en": "When buying equipment with cash, debit the equipment account first.",
+      "zh": "用现金购买设备时，先在设备账户记入借方。"
     }
   ],
   "decentralize": [
@@ -11001,6 +11281,20 @@
       ],
       "en": "You must meet a $500 deductible before insurance pays anything.",
       "zh": "你必须先自付满500美元的免赔额，保险才开始赔付。"
+    },
+    {
+      "for": [
+        "保险免赔额；可抵扣的"
+      ],
+      "en": "My student health plan has a five-hundred-dollar deductible each year.",
+      "zh": "我的学生健康保险每年有五百美元的免赔额。"
+    },
+    {
+      "for": [
+        "(保险)免赔额；自付额"
+      ],
+      "en": "This medical plan has a low deductible but higher premiums.",
+      "zh": "这个医疗方案自付门槛低，但保费较高。"
     }
   ],
   "deer": [
@@ -11199,6 +11493,13 @@
       ],
       "en": "A good manager knows how to delegate tasks to her team.",
       "zh": "好的经理懂得把任务委派给团队。"
+    },
+    {
+      "for": [
+        "委派，分派（任务）"
+      ],
+      "en": "I learned to delegate routine work so I could focus on strategy.",
+      "zh": "我学会了把日常事务分派出去，从而专注战略。"
     }
   ],
   "delete": [
@@ -11471,6 +11772,13 @@
       ],
       "en": "Run the install command to download every dependency the project needs.",
       "zh": "运行安装命令，下载项目所需的所有依赖项。"
+    },
+    {
+      "for": [
+        "依赖项；前置条件"
+      ],
+      "en": "We flagged the vendor API as a critical dependency from day one.",
+      "zh": "我们从第一天起就把供应商接口标记为关键前置条件。"
     }
   ],
   "dependent": [
@@ -11555,6 +11863,13 @@
       ],
       "en": "The parser limits the recursion depth to prevent stack overflow.",
       "zh": "解析器限制递归深度，以防止栈溢出。"
+    },
+    {
+      "for": [
+        "n. 〔情感的〕强烈程度；〔情况的〕严重程度"
+      ],
+      "en": "Few investors understood the depth of the company's financial crisis.",
+      "zh": "很少有投资者了解该公司财务危机的严重程度。"
     }
   ],
   "derelict": [
@@ -11959,6 +12274,13 @@
       ],
       "en": "The new funding round caused significant dilution for early shareholders.",
       "zh": "新一轮融资使早期股东的股权被大幅稀释。"
+    },
+    {
+      "for": [
+        "n. 价值降低； 股本稀释； 产权削弱"
+      ],
+      "en": "The new share issue caused a dilution of existing shareholders' ownership.",
+      "zh": "增发新股导致原有股东的持股比例被稀释。"
     }
   ],
   "dim": [
@@ -12487,6 +12809,13 @@
       ],
       "en": "This Linux distribution ships with a recent compiler toolchain.",
       "zh": "这个 Linux 发行版自带较新的编译工具链。"
+    },
+    {
+      "for": [
+        "n. 分销； 分发， 分配； 散布， 分布"
+      ],
+      "en": "The company expanded its distribution network across Southeast Asia.",
+      "zh": "公司将其分销网络扩展到了整个东南亚。"
     }
   ],
   "ditch": [
@@ -12612,6 +12941,13 @@
       "en": "The vote exposed deep divisions within the ruling party.",
       "zh": "这次投票暴露了执政党内部的严重分歧。",
       "form": "divisions"
+    },
+    {
+      "for": [
+        "n. 分， 分开； 分配； 隔开； 部门； 分歧， 分裂； 除"
+      ],
+      "en": "She was appointed head of the marketing division last month.",
+      "zh": "她上个月被任命为市场营销部门的负责人。"
     }
   ],
   "divorced": [
@@ -12677,6 +13013,13 @@
       ],
       "en": "The bank asked for documentation of my income.",
       "zh": "银行要我提供收入证明材料。"
+    },
+    {
+      "for": [
+        "n. 〔用于引证的〕文件资料，证明文件"
+      ],
+      "en": "Please submit all supporting documentation with your insurance claim.",
+      "zh": "请在提交保险索赔时附上所有证明文件。"
     }
   ],
   "does": [
@@ -12706,6 +13049,13 @@
       ],
       "en": "No country should interfere in the domestic affairs of another.",
       "zh": "任何国家都不应干涉他国内政。"
+    },
+    {
+      "for": [
+        "adj. 本国的， 国内的； 家的， 家用的； 驯养的"
+      ],
+      "en": "Domestic demand for steel rose sharply in the second quarter.",
+      "zh": "第二季度国内钢材需求急剧上升。"
     }
   ],
   "domicile": [
@@ -12849,6 +13199,13 @@
       ],
       "en": "The lawyer will draft a new contract for us.",
       "zh": "律师会为我们起草一份新合同。"
+    },
+    {
+      "for": [
+        "n. 汇票； 付款通知； 吃水； 草案"
+      ],
+      "en": "Please send us a bank draft for the full amount.",
+      "zh": "请寄给我们一张全额银行汇票。"
     }
   ],
   "drag": [
@@ -13128,6 +13485,13 @@
       ],
       "en": "I watched the water drop slowly from the leaky faucet.",
       "zh": "我看着水从漏水的水龙头里慢慢滴下来。"
+    },
+    {
+      "for": [
+        "v. 落下；下降，降低；停止，放弃；n. 下降； 下降的距离； 滴； 微量， 一点点"
+      ],
+      "en": "The company reported a sharp drop in sales last quarter.",
+      "zh": "公司报告称上季度销售额急剧下降。"
     }
   ],
   "drop-off": [
@@ -13242,6 +13606,13 @@
       ],
       "en": "The sky stayed a dull gray all afternoon.",
       "zh": "整个下午天空都是灰蒙蒙的。"
+    },
+    {
+      "for": [
+        "adj. 不景气的； 乏味的， 单调的； 晦暗的； 阴沉的； 低沉的， 沉闷的； 愚钝的， 笨的； 钝的， 不锋利的"
+      ],
+      "en": "Business is usually dull during the first weeks of summer.",
+      "zh": "夏季的头几周生意通常很不景气。"
     }
   ],
   "dummy": [
@@ -13558,6 +13929,13 @@
       ],
       "en": "Each edge in the graph connects two nodes.",
       "zh": "图中的每条边都连接两个节点。"
+    },
+    {
+      "for": [
+        "v. 侧着移动， 徐徐移动；n. 棱，边缘；刀口，刃；优势，优越条件"
+      ],
+      "en": "Lower costs give our company an edge over its competitors.",
+      "zh": "较低的成本使我们公司比竞争对手更具优势。"
     }
   ],
   "editor": [
@@ -14803,6 +15181,13 @@
       ],
       "en": "The museum's most popular exhibit is a huge dinosaur skeleton.",
       "zh": "这家博物馆最受欢迎的展品是一具巨大的恐龙骨架。"
+    },
+    {
+      "for": [
+        "展品；陈列"
+      ],
+      "en": "Please do not touch any exhibit inside the museum's main gallery.",
+      "zh": "请勿触摸博物馆主展厅内的任何展品。"
     }
   ],
   "exhilaration": [
@@ -15050,6 +15435,13 @@
       ],
       "en": "The child class can extend the base class with new methods.",
       "zh": "子类可以继承基类并添加新方法。"
+    },
+    {
+      "for": [
+        "扩展；延伸"
+      ],
+      "en": "In this paper, we extend the original model to multilingual settings.",
+      "zh": "本文将原有模型扩展到多语言场景。"
     }
   ],
   "extension": [
@@ -16020,6 +16412,13 @@
       ],
       "en": "Search existing issues before filing a new bug report.",
       "zh": "提交新的缺陷报告之前，请先搜索已有的问题。"
+    },
+    {
+      "for": [
+        "n. 锉；锉屑；文件归档；vt. 锉（file的现在分词）"
+      ],
+      "en": "Mary spent the whole afternoon filing invoices in the office.",
+      "zh": "玛丽整个下午都在办公室里把发票归档。"
     }
   ],
   "fill": [
@@ -16399,6 +16798,13 @@
         "zhAuthor": "sherryyyf",
         "edited": true
       }
+    },
+    {
+      "for": [
+        "adv. 平直地； 直截了当地；adj. 萧条的；平的，平坦的；固定的，统一的；漏气的；单调的，沉闷的；扁平的；浅的；n. 一套房间，公寓套房；单元住宅"
+      ],
+      "en": "Sales stayed flat in the second quarter despite heavy advertising.",
+      "zh": "尽管大力做广告，第二季度的销售额仍然毫无起色。"
     }
   ],
   "flay": [
@@ -16473,6 +16879,13 @@
         "zhAuthor": "LeviHighway",
         "edited": true
       }
+    },
+    {
+      "for": [
+        "v. 发行； 浮动， 漂浮， 飘动"
+      ],
+      "en": "The firm plans to float its shares on the stock market.",
+      "zh": "该公司计划让其股票在股市上发行。"
     }
   ],
   "floatation": [
@@ -16756,6 +17169,13 @@
       ],
       "en": "Each follower appends log entries received from the current cluster leader.",
       "zh": "每个从节点都会追加从当前集群领导者接收到的日志条目。"
+    },
+    {
+      "for": [
+        "n. 市场追随者"
+      ],
+      "en": "As a market follower, the firm copies the leader's successful products.",
+      "zh": "作为市场跟随型企业，该公司仿效领先者的成功产品。"
     }
   ],
   "following": [
@@ -17081,6 +17501,13 @@
       "for": [
         "a.早的；迅速的"
       ]
+    },
+    {
+      "for": [
+        "n. 前锋；期货；vt. 促进； 转交， 转运； 发送"
+      ],
+      "en": "Please forward this invoice to our accounts department today.",
+      "zh": "请今天把这张发票转给我们的财务部门。"
     }
   ],
   "fossilize": [
@@ -18288,6 +18715,13 @@
       ],
       "en": "The going rate for a hotel room here is about 100 dollars.",
       "zh": "这里一间酒店房间的现行价格大约是100美元。"
+    },
+    {
+      "for": [
+        "adj. 现行的；营业中的；n. 离去；进展"
+      ],
+      "en": "We pay all our temporary staff the going rate for the job.",
+      "zh": "我们按现行标准向所有临时员工支付这份工作的报酬。"
     }
   ],
   "golden": [
@@ -19480,6 +19914,13 @@
       "en": "She felt hedged in by strict rules and endless paperwork.",
       "zh": "严格的规章和没完没了的文书工作让她感到处处受限。",
       "form": "hedged"
+    },
+    {
+      "for": [
+        "v. 避免直接回答；n. 套头交易；v. 以套期保值避免损失；n. 保值措施；套期保值；树篱；防备；障碍物；套头，两面下注以避免损失；vt. 用篱笆围"
+      ],
+      "en": "Investors buy gold as a hedge against rising inflation.",
+      "zh": "投资者购买黄金，作为抵御通胀上升的保值手段。"
     }
   ],
   "height": [
@@ -19659,6 +20100,13 @@
       "en": "Bus fares were hiked again this year.",
       "zh": "今年公交车票价又涨了。",
       "form": "hiked"
+    },
+    {
+      "for": [
+        "n. 徒步旅行；（价格等的）大幅上涨；v. 徒步旅行；提高（价格等）"
+      ],
+      "en": "Customers complained about the sudden price hike last month.",
+      "zh": "顾客们对上个月价格的突然大幅上涨表示不满。"
     }
   ],
   "him": [
@@ -20127,6 +20575,13 @@
       "en": "The museum houses over ten thousand paintings.",
       "zh": "这家博物馆收藏了一万多幅画。",
       "form": "houses"
+    },
+    {
+      "for": [
+        "n. 议院；v. 让…居住，给…提供住房"
+      ],
+      "en": "The new building will house over two hundred office staff.",
+      "zh": "这座新楼将容纳两百多名办公人员。"
     }
   ],
   "housekeeping": [
@@ -20328,13 +20783,6 @@
       ],
       "en": "The app's new iconography makes each function easy to recognize.",
       "zh": "这款应用的新图标体系让每项功能都一目了然。"
-    }
-  ],
-  "ideas": [
-    {
-      "for": [
-        "abbr. 工业设计优秀奖"
-      ]
     }
   ],
   "identify": [
@@ -20825,6 +21273,13 @@
       ],
       "en": "Adding an index to this column makes the query faster.",
       "zh": "给这一列添加索引能让查询更快。"
+    },
+    {
+      "for": [
+        "n. 索引；标志，表示；指数，率；v. 为…编索引， 把…编入索引"
+      ],
+      "en": "The consumer price index rose slightly last month.",
+      "zh": "上个月消费者价格指数略有上升。"
     }
   ],
   "indexing": [
@@ -22402,6 +22857,13 @@
       ],
       "en": "We understand the problem, so there's no need to labour the point.",
       "zh": "我们明白这个问题，所以没必要再反复赘述了。"
+    },
+    {
+      "for": [
+        "vi. 劳动； 努力； 费力地前行， 吃力地行动；n. 劳动；劳工；分娩；阵痛"
+      ],
+      "en": "The new machines will save a great deal of manual labour.",
+      "zh": "新机器将节省大量体力劳动。"
     }
   ],
   "labyrinth": [
@@ -22643,6 +23105,13 @@
       ],
       "en": "The city will launch a campaign against food waste next month.",
       "zh": "该市将于下个月发起一场反对食物浪费的运动。"
+    },
+    {
+      "for": [
+        "v. 发布，推出（新产品）；发起；n. 发布会；发射"
+      ],
+      "en": "The company will launch its new smartphone next month.",
+      "zh": "公司将于下个月推出新款智能手机。"
     }
   ],
   "launching": [
@@ -23028,6 +23497,13 @@
       ],
       "en": "She wrote a letter to her parents.",
       "zh": "她给父母写了一封信。"
+    },
+    {
+      "for": [
+        "n. 信，函；v. 把字(母)写[画，绘]于"
+      ],
+      "en": "We received a letter from the bank confirming the loan.",
+      "zh": "我们收到了银行确认贷款的函件。"
     }
   ],
   "level": [
@@ -23076,6 +23552,13 @@
       ],
       "en": "High financial leverage can magnify both profits and losses.",
       "zh": "高财务杠杆会同时放大收益和亏损。"
+    },
+    {
+      "for": [
+        "充分利用，借力"
+      ],
+      "en": "I was able to leverage existing customer data to target campaigns.",
+      "zh": "我得以借助现有客户数据实现精准投放。"
     }
   ],
   "lexical": [
@@ -24541,6 +25024,20 @@
       ],
       "en": "Add a top margin to separate the button from the form.",
       "zh": "添加上外边距，把按钮和表单隔开。"
+    },
+    {
+      "for": [
+        "外边距；页边距"
+      ],
+      "en": "Increase the margin around each card so the layout feels less crowded.",
+      "zh": "加大每张卡片周围的外边距，让布局显得不那么拥挤。"
+    },
+    {
+      "for": [
+        "n. 利润； 页边空白； 差数， 差额； 余地， 余裕； 极限， 界限； 边， 边缘； 赚头， 利润； 保证金， 定金"
+      ],
+      "en": "Higher rents have reduced our profit margin this year.",
+      "zh": "房租上涨使我们今年的利润率下降了。"
     }
   ],
   "marginal": [
@@ -25213,6 +25710,13 @@
       ],
       "en": "The senior engineer agreed to mentor the new recruits.",
       "zh": "这位资深工程师同意指导新来的员工。"
+    },
+    {
+      "for": [
+        "指导，带教；导师"
+      ],
+      "en": "I volunteered to mentor two new hires who were struggling.",
+      "zh": "我自愿带教两名适应吃力的新员工。"
     }
   ],
   "merchant": [
@@ -26600,6 +27104,13 @@
       ],
       "en": "The company's net profit rose to ten million dollars this year.",
       "zh": "这家公司今年的净利润增加到了一千万美元。"
+    },
+    {
+      "for": [
+        "adj. 净的，纯的；n. 网，网状系统；v. 净得， 净赚"
+      ],
+      "en": "The company reported a net profit of two million dollars.",
+      "zh": "该公司公布的纯利润为两百万美元。"
     }
   ],
   "nettle": [
@@ -27567,6 +28078,14 @@
       ],
       "en": "Addition is the most basic operation in arithmetic.",
       "zh": "加法是算术中最基本的运算。"
+    },
+    {
+      "for": [
+        "n. 操作， 运转； 经营； 作用； 行动， 活动； 手术； 运算"
+      ],
+      "en": "The company began its business operations in Asia last year.",
+      "zh": "该公司去年开始在亚洲开展业务经营。",
+      "form": "operations"
     }
   ],
   "operationalize": [
@@ -27586,6 +28105,13 @@
       ],
       "en": "The new rule becomes operative next month.",
       "zh": "这条新规定下个月起生效。"
+    },
+    {
+      "for": [
+        "adj. 实施的； 工作着的； 操作的； 运转的；n. 工人"
+      ],
+      "en": "The new pay rules will become operative in January.",
+      "zh": "新的薪酬规定将于一月开始实施。"
     }
   ],
   "operator": [
@@ -27732,6 +28258,13 @@
       ],
       "en": "The query returns results in ascending order by creation date.",
       "zh": "该查询按创建日期升序返回结果。"
+    },
+    {
+      "for": [
+        "v. 命令， 嘱咐； 定购， 定做； 叫； 整理， 安排；n. 次序，顺序；整齐，有条理，正常状况；治安，秩序；命令，嘱咐；订购，订货；种类；汇票，汇单"
+      ],
+      "en": "We would like to place an order for fifty chairs.",
+      "zh": "我们想订购五十把椅子。"
     }
   ],
   "organ": [
@@ -27796,6 +28329,13 @@
       ],
       "en": "The company's orientation is toward online sales.",
       "zh": "公司的经营取向是网络销售。"
+    },
+    {
+      "for": [
+        "新员工入职培训会"
+      ],
+      "en": "Orientation covers company policies, benefits, and basic security rules.",
+      "zh": "迎新培训内容包括公司制度、福利和基本安全规定。"
     }
   ],
   "original": [
@@ -27938,6 +28478,13 @@
       "en": "The company sells its goods through wholesale outlets across Asia.",
       "zh": "这家公司通过遍布亚洲的批发经销网点销售商品。",
       "form": "outlets"
+    },
+    {
+      "for": [
+        "n. 出口， 出路； 发泄途径； 排泄口； 渠道； 销路； 品牌折扣店"
+      ],
+      "en": "The company opened a new retail outlet in the city.",
+      "zh": "公司在该市开设了一家新的零售门店。"
     }
   ],
   "outlier": [
@@ -28129,6 +28676,13 @@
       ],
       "en": "Lawmakers proposed a sweeping overhaul of the public healthcare system.",
       "zh": "议员们提议对公共医疗体系进行全面改革。"
+    },
+    {
+      "for": [
+        "全面改革，彻底整改"
+      ],
+      "en": "I proposed we overhaul the training program for new sales representatives.",
+      "zh": "我提议彻底改革新销售代表的培训项目。"
     }
   ],
   "overhead": [
@@ -28139,6 +28693,13 @@
       ],
       "en": "The company cut overhead by moving to a smaller office.",
       "zh": "公司搬到较小的办公室，从而削减了间接费用。"
+    },
+    {
+      "for": [
+        "adv. 在头顶上；adj. 在头顶上的，上面的，架空的；n. 间接费用； 日常开支； 企业一般管理费用"
+      ],
+      "en": "We must cut our overhead to keep the business profitable.",
+      "zh": "我们必须削减日常开支，才能保持公司盈利。"
     }
   ],
   "overlay": [
@@ -29777,6 +30338,13 @@
       ],
       "en": "The startup made a pivot from hardware to software services.",
       "zh": "这家初创公司完成了从硬件向软件服务的战略转型。"
+    },
+    {
+      "for": [
+        "(职业)转向，转型"
+      ],
+      "en": "After five years in finance, I decided to pivot into product management.",
+      "zh": "在金融行业干了五年后，我决定转做产品管理。"
     }
   ],
   "place": [
@@ -30701,6 +31269,13 @@
       ],
       "en": "The doctor performed a post-mortem to find out the cause of death.",
       "zh": "医生做了尸检，查明了死因。"
+    },
+    {
+      "for": [
+        "事后复盘"
+      ],
+      "en": "Our blameless post-mortem revealed gaps in the release approval process.",
+      "zh": "我们的无追责复盘暴露了发布审批流程中的漏洞。"
     }
   ],
   "posterior": [
@@ -30723,13 +31298,6 @@
       ],
       "en": "The soup is cooking in a big pot.",
       "zh": "汤正在一口大锅里煮着。"
-    }
-  ],
-  "pots": [
-    {
-      "for": [
-        "abbr. 光学地面模拟器（Photo-Optical Terrain Simulator）；简易老式电话服务（Plain Old Telephone Service）"
-      ]
     }
   ],
   "pound": [
@@ -31376,6 +31944,13 @@
       ],
       "en": "The principal reason for the trip was to see my grandma.",
       "zh": "这次出行的主要原因是去看奶奶。"
+    },
+    {
+      "for": [
+        "adj. 重要的，主要的；n. 负责人， 校长； 资本， 本金； 主要演员， 主角"
+      ],
+      "en": "We must repay both the principal and the interest by June.",
+      "zh": "我们必须在六月前偿还本金和利息。"
     }
   ],
   "print": [
@@ -31444,6 +32019,13 @@
       ],
       "en": "She is on a three-month probation at her new job.",
       "zh": "她在新单位试用三个月。"
+    },
+    {
+      "for": [
+        "n. 试用， 见习； 缓刑； 察看"
+      ],
+      "en": "All new staff are on probation for their first three months.",
+      "zh": "所有新员工入职头三个月为试用期。"
     }
   ],
   "procedural": [
@@ -31462,6 +32044,13 @@
       ],
       "en": "The stored procedure updates all pending orders in one transaction.",
       "zh": "这个存储过程在一个事务中更新所有待处理订单。"
+    },
+    {
+      "for": [
+        "实验步骤；流程"
+      ],
+      "en": "Every participant followed the same experimental procedure in a quiet room.",
+      "zh": "每位受试者都在安静的房间里按照相同的实验步骤操作。"
     }
   ],
   "proceeding": [
@@ -31590,6 +32179,20 @@
       ],
       "en": "We need to profile the program to find performance bottlenecks.",
       "zh": "我们需要对程序做性能分析，找出瓶颈所在。"
+    },
+    {
+      "for": [
+        "n. 侧面，轮廓；人物简介，概况；v. 描述…的概况；写简介"
+      ],
+      "en": "Please update the company profile on our website this week.",
+      "zh": "请在本周更新我们网站上的公司简介。"
+    },
+    {
+      "for": [
+        "n. 简介，人物简介；传略；形象，侧面，轮廓；姿态，引人注目的状态；vt. 为…描绘； 写…的传略"
+      ],
+      "en": "Please update the company profile on our website this week.",
+      "zh": "请在本周更新我们网站上的公司简介。"
     }
   ],
   "profit": [
@@ -31602,6 +32205,13 @@
       ],
       "en": "The shop made a good profit last month.",
       "zh": "这家店上个月的利润很可观。"
+    },
+    {
+      "for": [
+        "v. 得益；n. 利润，收益；益处；v. 有益于，有利于"
+      ],
+      "en": "The company made a large profit on overseas sales last year.",
+      "zh": "公司去年在海外销售上赚取了丰厚的利润。"
     }
   ],
   "program": [
@@ -31873,6 +32483,13 @@
       ],
       "en": "Investors should read the prospectus carefully before buying the new shares.",
       "zh": "投资者在认购新股前应仔细阅读招股说明书。"
+    },
+    {
+      "for": [
+        "n. 募股说明书； 计划书；发起书； 产品简介； 广告小册子"
+      ],
+      "en": "Investors should read the prospectus carefully before buying any shares.",
+      "zh": "投资者在购买任何股票前都应仔细阅读招股说明书。"
     }
   ],
   "protagonist": [
@@ -32633,6 +33250,13 @@
       ],
       "en": "The general tried to rally his scattered troops before dawn.",
       "zh": "将军试图在黎明前重新集结溃散的部队。"
+    },
+    {
+      "for": [
+        "召集；凝聚（团队）"
+      ],
+      "en": "She managed to rally the team around a bold quarterly goal.",
+      "zh": "她成功让团队围绕一个大胆的季度目标拧成一股绳。"
     }
   ],
   "rallying": [
@@ -33065,6 +33689,13 @@
       ],
       "en": "The new model improves recall without sacrificing much precision.",
       "zh": "新模型在几乎不牺牲精确率的情况下提高了召回率。"
+    },
+    {
+      "for": [
+        "召回（产品）"
+      ],
+      "en": "The brand announced a recall after several chargers overheated.",
+      "zh": "多个充电器过热后，该品牌宣布将产品收回处理。"
     }
   ],
   "receive": [
@@ -33093,6 +33724,13 @@
       ],
       "en": "The package was returned because the receiver had moved away.",
       "zh": "包裹被退回了，因为收件人已经搬走了。"
+    },
+    {
+      "for": [
+        "n. 破产案产业管理人； 涉讼财产管理人； 听筒； 接收器"
+      ],
+      "en": "The court appointed a receiver to manage the bankrupt firm's assets.",
+      "zh": "法院指定了一名管理人来管理这家破产公司的资产。"
     }
   ],
   "reception": [
@@ -33177,6 +33815,13 @@
       ],
       "en": "Many governments now recognize that climate change threatens economic stability.",
       "zh": "许多国家的政府如今承认，气候变化威胁着经济稳定。"
+    },
+    {
+      "for": [
+        "认可；表彰"
+      ],
+      "en": "We recognize quiet contributors during our monthly all-hands meeting.",
+      "zh": "我们在每月全员大会上表彰默默付出的同事。"
     }
   ],
   "recoil": [
@@ -33266,6 +33911,13 @@
       ],
       "en": "We used a phone to record the whole concert.",
       "zh": "我们用手机把整场音乐会录了下来。"
+    },
+    {
+      "for": [
+        "adj. 创纪录的， 空前的；n. 记录，记载，报告；经历，履历，历史；最高纪录，最好成绩；唱片；v. 记录， 记载， 登记； 录音， 录影， 录下"
+      ],
+      "en": "Please keep an accurate record of all your business expenses.",
+      "zh": "请准确记录你的所有业务开支。"
     }
   ],
   "recover": [
@@ -33312,6 +33964,13 @@
       ],
       "en": "The build turned red after the last commit broke a test.",
       "zh": "最后一次提交导致一个测试失败，构建状态变红了。"
+    },
+    {
+      "for": [
+        "adj. 红色的；n. 红色；红颜料；负债"
+      ],
+      "en": "The company has been in the red for two years.",
+      "zh": "这家公司已经连续两年处于亏损状态。"
     }
   ],
   "redeem": [
@@ -34015,6 +34674,13 @@
       ],
       "en": "The court granted a remission of the fine for the poor family.",
       "zh": "法院豁免了这个贫困家庭的罚款。"
+    },
+    {
+      "for": [
+        "n. 豁免， 免除； 缓和； 宽恕"
+      ],
+      "en": "The company applied for a remission of import duties.",
+      "zh": "公司申请免除进口关税。"
     }
   ],
   "remit": [
@@ -34025,6 +34691,13 @@
       ],
       "en": "Please remit the money to our bank account by Friday.",
       "zh": "请在周五前把钱汇到我们的银行账户。"
+    },
+    {
+      "for": [
+        "v. 汇款， 汇寄； 免除； 缓和， 减轻"
+      ],
+      "en": "Please remit payment within thirty days of the invoice date.",
+      "zh": "请在发票开具之日起三十天内汇款。"
     }
   ],
   "remote": [
@@ -34225,6 +34898,13 @@
       ],
       "en": "The binary representation of the number five is 101.",
       "zh": "数字五的二进制表示是101。"
+    },
+    {
+      "for": [
+        "陈述"
+      ],
+      "en": "The seller made a false representation about the company's outstanding debts.",
+      "zh": "卖方就该公司的未偿债务作出了虚假陈述。"
     }
   ],
   "reprieve": [
@@ -34431,6 +35111,13 @@
       ],
       "en": "Multi-region failover strengthens the resilience of distributed cloud services.",
       "zh": "多区域故障转移增强了分布式云服务的系统韧性。"
+    },
+    {
+      "for": [
+        "韧性，抗压力"
+      ],
+      "en": "Losing a key account taught me resilience and better risk planning.",
+      "zh": "丢掉一个大客户让我学会了坚韧，也更懂得预判风险。"
     }
   ],
   "resolution": [
@@ -34792,6 +35479,13 @@
       ],
       "en": "How much is a return ticket to London?",
       "zh": "去伦敦的往返票多少钱？"
+    },
+    {
+      "for": [
+        "adj. 往返的；vt. 归还；回报；使回复，使恢复"
+      ],
+      "en": "Please return the goods within thirty days for a refund.",
+      "zh": "请在三十天内退回货物以获得退款。"
     }
   ],
   "returned": [
@@ -35273,6 +35967,13 @@
       ],
       "en": "The company began a phased rollout of the new feature last week.",
       "zh": "公司上周开始分批推出这项新功能。"
+    },
+    {
+      "for": [
+        "分批推行；上线推广"
+      ],
+      "en": "A phased rollout allowed us to catch defects before wider exposure.",
+      "zh": "分阶段推广让我们能在扩大覆盖前发现缺陷。"
     }
   ],
   "room": [
@@ -35748,6 +36449,13 @@
       ],
       "en": "The system has a built-in safeguard against accidental data loss.",
       "zh": "该系统内置了防止数据意外丢失的安全保护措施。"
+    },
+    {
+      "for": [
+        "保护；保障措施"
+      ],
+      "en": "The contract includes a safeguard against sudden price increases by the supplier.",
+      "zh": "合同中包含一项防止供应商突然涨价的保障条款。"
     }
   ],
   "safety": [
@@ -35862,6 +36570,13 @@
       ],
       "en": "The project needs official sanction before it can start.",
       "zh": "这个项目要先得到官方批准才能开始。"
+    },
+    {
+      "for": [
+        "v. 正式许可，批准，接受；n. 批准，准许"
+      ],
+      "en": "The board refused to sanction the proposed budget increase.",
+      "zh": "董事会拒绝批准提议的预算增加方案。"
     }
   ],
   "sap": [
@@ -36646,6 +37361,14 @@
       ],
       "en": "Accessing an invalid memory segment will crash the program.",
       "zh": "访问无效的内存段会导致程序崩溃。"
+    },
+    {
+      "for": [
+        "v. 分割市场；n. 部分，片段，断片；瓣；部门"
+      ],
+      "en": "The company divides its market into segments by customer age.",
+      "zh": "公司按顾客年龄把市场划分为几个部分。",
+      "form": "segments"
     }
   ],
   "seizure": [
@@ -37091,6 +37814,13 @@
       ],
       "en": "The two companies agreed to settle their long dispute.",
       "zh": "两家公司同意了结长期以来的争端。"
+    },
+    {
+      "for": [
+        "v. 安家； 飞落， 停留； 安定； 下沉； 平静， 稳定；v. 解决，调停；安排；支付，结算，偿还；使安定"
+      ],
+      "en": "Please settle your account within thirty days of receiving the invoice.",
+      "zh": "请在收到发票后三十天内结清账款。"
     }
   ],
   "settlement": [
@@ -37300,6 +38030,14 @@
       ],
       "en": "Threads in the same process share the same memory space.",
       "zh": "同一进程中的线程共享同一块内存空间。"
+    },
+    {
+      "for": [
+        "v. 共享；共用，合用；n. 股，股份"
+      ],
+      "en": "She owns five hundred shares in a large technology company.",
+      "zh": "她持有一家大型科技公司的五百股股票。",
+      "form": "shares"
     }
   ],
   "sharp": [
@@ -38171,6 +38909,13 @@
       ],
       "en": "The company used price skimming to earn high profits from early buyers.",
       "zh": "该公司采用撇脂定价策略，从早期买家身上赚取高额利润。"
+    },
+    {
+      "for": [
+        "n. 撇脂定价；撇取浮沫"
+      ],
+      "en": "Price skimming lets the firm recover development costs from early buyers.",
+      "zh": "撇脂定价让公司能从早期买家身上收回开发成本。"
     }
   ],
   "skimpy": [
@@ -38739,6 +39484,13 @@
       ],
       "en": "He is the sole owner of the small shop.",
       "zh": "他是这家小店的唯一老板。"
+    },
+    {
+      "for": [
+        "adj. 单独的，唯一的；独有的；n. 脚底， 鞋底， 袜底"
+      ],
+      "en": "We are the sole distributor of these products in Europe.",
+      "zh": "我们是这些产品在欧洲的独家经销商。"
     }
   ],
   "solicit": [
@@ -39298,6 +40050,13 @@
       ],
       "en": "The main sponsor of the marathon is a local bank.",
       "zh": "这场马拉松的主要赞助商是一家本地银行。"
+    },
+    {
+      "for": [
+        "（职场）提携人；项目发起高管"
+      ],
+      "en": "A senior sponsor advocated for my promotion during the talent review.",
+      "zh": "一位资深高管在人才盘点会上力荐我晋升。"
     }
   ],
   "spoonful": [
@@ -39733,6 +40492,13 @@
       ],
       "en": "The stakeholder held the money until the bet was settled.",
       "zh": "赌金保管人一直保管着钱，直到赌局见了分晓。"
+    },
+    {
+      "for": [
+        "利益相关方"
+      ],
+      "en": "I updated every stakeholder weekly to avoid surprises near launch.",
+      "zh": "我每周向各相关方同步进展，避免临近上线时出现意外。"
     }
   ],
   "stalk": [
@@ -40015,6 +40781,13 @@
       "for": [
         "n. 艺术级的"
       ]
+    },
+    {
+      "for": [
+        "最先进的；当前最优的"
+      ],
+      "en": "Our approach achieves results comparable to state-of-the-art methods at lower cost.",
+      "zh": "我们的方法以更低的成本取得了与当前最优方法相当的结果。"
     }
   ],
   "statement": [
@@ -40494,6 +41267,13 @@
       ],
       "en": "My father bought stock in a tech company last year.",
       "zh": "我爸爸去年买了一家科技公司的股票。"
+    },
+    {
+      "for": [
+        "adj. 常用的， 常备的"
+      ],
+      "en": "She gave her stock answer when asked about the delay.",
+      "zh": "被问到延误的事时，她给出了一贯的套话回答。"
     }
   ],
   "stodgy": [
@@ -40771,6 +41551,13 @@
       "for": [
         "adj. 流线型的"
       ]
+    },
+    {
+      "for": [
+        "精简优化(流程)"
+      ],
+      "en": "I helped streamline onboarding, cutting setup time from days to hours.",
+      "zh": "我协助优化了入职流程，把准备时间从几天缩至几小时。"
     }
   ],
   "strength": [
@@ -41182,6 +41969,13 @@
       ],
       "en": "The dog showed submission by lying on its back.",
       "zh": "小狗仰面躺下露出肚皮，表示服从。"
+    },
+    {
+      "for": [
+        "投稿；提交物"
+      ],
+      "en": "The journal confirmed receipt of our submission and assigned two reviewers.",
+      "zh": "期刊确认收到了我们的稿件，并指派了两位审稿人。"
     }
   ],
   "submit": [
@@ -41295,6 +42089,13 @@
       ],
       "en": "Honey is a good substitute for sugar in this recipe.",
       "zh": "在这道食谱里，蜂蜜是很好的糖类代用品。"
+    },
+    {
+      "for": [
+        "替换；替代品"
+      ],
+      "en": "Could I substitute a green salad for the fries, please?",
+      "zh": "请问可以把薯条换成蔬菜沙拉吗？"
     }
   ],
   "substitution": [
@@ -41701,6 +42502,13 @@
       ],
       "en": "She stepped back to survey the painting before making any comment.",
       "zh": "她后退一步仔细审视这幅画，然后才发表评论。"
+    },
+    {
+      "for": [
+        "综述；调查"
+      ],
+      "en": "This survey summarizes recent research on machine translation and identifies open problems.",
+      "zh": "这篇综述总结了机器翻译的最新研究，并指出了尚未解决的问题。"
     }
   ],
   "survive": [
@@ -41786,6 +42594,13 @@
       ],
       "en": "Repeated failed logins may trigger a temporary suspension of your account.",
       "zh": "多次登录失败可能导致你的账号被暂时停用。"
+    },
+    {
+      "for": [
+        "账户停用（封号）"
+      ],
+      "en": "Manipulating reviews can lead to immediate account suspension.",
+      "zh": "操纵评论可能导致账户立即被停用。"
     }
   ],
   "sustain": [
@@ -42640,6 +43455,13 @@
       ],
       "en": "The minister was forced to tender his resignation after the scandal.",
       "zh": "丑闻发生后，这位部长被迫提出辞呈。"
+    },
+    {
+      "for": [
+        "n. 投标；adj. 嫩的；脆弱的；疼痛的，一触即痛的；温柔的；v. 投标；v. 提出"
+      ],
+      "en": "Our company submitted a tender for the new highway project.",
+      "zh": "我们公司为新的公路项目提交了投标书。"
     }
   ],
   "tenor": [
@@ -42796,6 +43618,13 @@
       ],
       "en": "The two companies agreed to the terms of the deal.",
       "zh": "两家公司同意了这笔交易的条件。"
+    },
+    {
+      "for": [
+        "n. 条款；条件；措辞；关系"
+      ],
+      "en": "Both parties agreed to the terms of the new contract.",
+      "zh": "双方同意了新合同的各项条款。"
     }
   ],
   "terrace": [
@@ -44165,6 +44994,13 @@
       ],
       "en": "The boat sank into the trough between two waves.",
       "zh": "小船落进了两道浪之间的波谷。"
+    },
+    {
+      "for": [
+        "n. 槽， 水槽； 低谷， 低潮"
+      ],
+      "en": "Sales hit a trough in March before recovering strongly.",
+      "zh": "销售额在三月跌至低谷，随后强劲回升。"
     }
   ],
   "true": [
@@ -45148,6 +45984,13 @@
       ],
       "en": "There is a wide variance between his words and his actions.",
       "zh": "他说的话和他的行为相差很大。"
+    },
+    {
+      "for": [
+        "方差"
+      ],
+      "en": "A higher variance in returns usually signals a riskier investment.",
+      "zh": "收益率的方差越大，通常意味着投资风险越高。"
     }
   ],
   "variant": [
@@ -45435,6 +46278,13 @@
       ],
       "en": "A great leader needs courage as well as vision.",
       "zh": "伟大的领导者既需要远见，也需要勇气。"
+    },
+    {
+      "for": [
+        "n. 公司的长远目标； 想象， 幻想， 幻觉， 梦幻； 视力， 视觉"
+      ],
+      "en": "The chief executive outlined her vision for the company's future.",
+      "zh": "首席执行官阐述了她为公司未来设定的长远目标。"
     }
   ],
   "visual": [
@@ -46219,6 +47069,13 @@
       ],
       "en": "They lost a fortune on a wildcat drilling venture.",
       "zh": "他们在一个高风险的钻探项目上赔了一大笔钱。"
+    },
+    {
+      "for": [
+        "n. 野猫；adj. （罢工）未经工会批准的；冒险的，不可靠的"
+      ],
+      "en": "A wildcat strike halted production without any approval from the union.",
+      "zh": "一场未经工会批准的罢工使生产陷入停顿。"
     }
   ],
   "will": [
@@ -46734,6 +47591,13 @@
       "en": "This small field yields a lot of wheat every year.",
       "zh": "这块地每年都能产出很多小麦。",
       "form": "yields"
+    },
+    {
+      "for": [
+        "v. 屈服，顺从；倒塌，垮掉；产出，产生；让渡，让与；n. 产量， 产额； 收益， 利润"
+      ],
+      "en": "The bond offers an annual yield of five percent.",
+      "zh": "这只债券的年收益率为百分之五。"
     }
   ],
   "yoke": [
@@ -46853,6 +47717,13 @@
       ],
       "en": "Database normalization removes redundant data by splitting it into related tables.",
       "zh": "数据库范式化通过将数据拆分到相互关联的表中来消除冗余。"
+    },
+    {
+      "for": [
+        "归一化；规范化"
+      ],
+      "en": "We applied min-max normalization to scale all features between zero and one.",
+      "zh": "我们采用最小-最大归一化，将所有特征缩放到0到1之间。"
     }
   ],
   "durability": [
@@ -47013,6 +47884,13 @@
       ],
       "en": "A GraphQL subscription pushes new chat messages to clients in real time.",
       "zh": "GraphQL 的实时推送操作会把新的聊天消息即时发送给客户端。"
+    },
+    {
+      "for": [
+        "n. 订金； 认购"
+      ],
+      "en": "The share subscription closes on Friday, so investors must apply now.",
+      "zh": "股份认购周五截止，投资者必须现在提出申请。"
     }
   ],
   "introspection": [
@@ -47128,6 +48006,13 @@
       ],
       "en": "Batching database writes raised throughput from 2,000 to 9,000 requests per second.",
       "zh": "批量写入数据库后，吞吐量从每秒2000个请求提升到了9000个。"
+    },
+    {
+      "for": [
+        "吞吐量"
+      ],
+      "en": "Batching requests increased the system's throughput from 100 to 400 queries per second.",
+      "zh": "批量处理请求使系统吞吐量从每秒100次查询提升到400次。"
     }
   ],
   "faithfulness": [
@@ -47225,6 +48110,13 @@
       ],
       "en": "Profiling showed that the unindexed SQL query was the main performance bottleneck.",
       "zh": "性能剖析显示，未建索引的SQL查询是主要的性能瓶颈。"
+    },
+    {
+      "for": [
+        "瓶颈，卡点"
+      ],
+      "en": "Manual approvals had become the biggest bottleneck in our sales cycle.",
+      "zh": "人工审批已成为销售周期中最大的卡点。"
     }
   ],
   "quota": [
@@ -47459,6 +48351,1930 @@
       ],
       "en": "The pipeline pushes each tagged image to a private repository after testing.",
       "zh": "测试完成后，流水线会将每个打好标签的镜像推送到私有镜像仓库。"
+    }
+  ],
+  "positioning": [
+    {
+      "for": [
+        "市场定位"
+      ],
+      "en": "Clear positioning helps customers see why our product beats cheaper alternatives.",
+      "zh": "清晰的市场定位能让客户明白，我们的产品为何胜过更便宜的替代品。"
+    }
+  ],
+  "validation": [
+    {
+      "for": [
+        "验证"
+      ],
+      "en": "User interviews provided early validation of our idea before development began.",
+      "zh": "在开发开始前，用户访谈为我们的想法提供了初步验证。"
+    }
+  ],
+  "posting": [
+    {
+      "for": [
+        "过账"
+      ],
+      "en": "Posting transfers each journal entry to the correct ledger account.",
+      "zh": "过账就是把每笔日记账分录转记到相应的分类账账户。"
+    }
+  ],
+  "broker": [
+    {
+      "for": [
+        "经纪人；券商"
+      ],
+      "en": "Our broker executed the share purchase shortly after the market opened.",
+      "zh": "开市后不久，我们的经纪人就执行了这笔股票买入交易。"
+    }
+  ],
+  "diversification": [
+    {
+      "for": [
+        "分散投资；多元化"
+      ],
+      "en": "Diversification across stocks and bonds can reduce overall investment risk.",
+      "zh": "在股票和债券之间分散投资可以降低整体投资风险。"
+    }
+  ],
+  "correlation": [
+    {
+      "for": [
+        "相关性"
+      ],
+      "en": "Assets with low correlation help cushion a portfolio during market swings.",
+      "zh": "相关性较低的资产有助于在市场波动时缓冲投资组合的风险。"
+    }
+  ],
+  "benchmark": [
+    {
+      "for": [
+        "业绩基准"
+      ],
+      "en": "The fund beat its benchmark by three percentage points last year.",
+      "zh": "该基金去年的收益率超出业绩基准三个百分点。"
+    },
+    {
+      "for": [
+        "对标；基准"
+      ],
+      "en": "We benchmark salaries against similar firms in the region.",
+      "zh": "我们参照本地区同类公司来确定薪资水平。"
+    }
+  ],
+  "self-serve": [
+    {
+      "for": [
+        "自助式的"
+      ],
+      "en": "Our self-serve plan lets customers sign up without talking to sales.",
+      "zh": "我们的自助式套餐让客户无需联系销售人员即可注册开通。"
+    }
+  ],
+  "ROAS": [
+    {
+      "for": [
+        "广告支出回报率"
+      ],
+      "en": "Our ROAS reached 4:1, meaning each ad dollar generated four in revenue.",
+      "zh": "我们的广告支出回报率达到4:1，即每一美元广告费带来四美元收入。"
+    }
+  ],
+  "recline": [
+    {
+      "for": [
+        "放倒座椅靠背"
+      ],
+      "en": "Please check with the passenger behind you before you recline your seat.",
+      "zh": "放倒座椅靠背前，请先跟后排乘客打个招呼。"
+    }
+  ],
+  "lavatory": [
+    {
+      "for": [
+        "机上洗手间"
+      ],
+      "en": "Please return to your seat; the lavatory is unavailable during turbulence.",
+      "zh": "请回到座位上，颠簸期间机上洗手间暂停使用。"
+    }
+  ],
+  "turnstile": [
+    {
+      "for": [
+        "旋转闸机"
+      ],
+      "en": "Tap your transit card on the reader to get through the turnstile.",
+      "zh": "在读卡器上刷一下交通卡，就能通过闸机。"
+    }
+  ],
+  "minibar": [
+    {
+      "for": [
+        "房内迷你吧"
+      ],
+      "en": "Drinks and snacks from the minibar will be added to your bill.",
+      "zh": "房内迷你吧的饮料和零食会计入您的账单。"
+    }
+  ],
+  "counterparty": [
+    {
+      "for": [
+        "合同相对方；交易对手"
+      ],
+      "en": "Neither side may assign the contract without the counterparty's written consent.",
+      "zh": "未经合同相对方书面同意，任何一方不得转让本合同。"
+    }
+  ],
+  "signatory": [
+    {
+      "for": [
+        "签署人；签约方"
+      ],
+      "en": "Each signatory must initial every page before the contract takes effect.",
+      "zh": "合同生效前，每位签署人必须在每一页上签姓名首字母。"
+    }
+  ],
+  "covenant": [
+    {
+      "for": [
+        "契约承诺；约定事项"
+      ],
+      "en": "The loan covenant requires the borrower to maintain minimum cash reserves.",
+      "zh": "贷款中的约定事项要求借款人保持最低现金储备。"
+    }
+  ],
+  "generalizability": [
+    {
+      "for": [
+        "可推广性"
+      ],
+      "en": "Critics doubted the generalizability of the survey because it included only college students.",
+      "zh": "由于调查对象只有大学生，批评者质疑其结果的可推广性。"
+    }
+  ],
+  "taxonomy": [
+    {
+      "for": [
+        "分类体系"
+      ],
+      "en": "The authors propose a new taxonomy for classifying different types of software errors.",
+      "zh": "作者提出了一套新的分类体系，用于划分不同类型的软件错误。"
+    }
+  ],
+  "synthesis": [
+    {
+      "for": [
+        "综合归纳"
+      ],
+      "en": "The review offers a clear synthesis of findings from over fifty studies.",
+      "zh": "这篇评述对五十多项研究的发现做了清晰的综合归纳。"
+    }
+  ],
+  "notably": [
+    {
+      "for": [
+        "值得注意的是；尤其"
+      ],
+      "en": "Several factors were ignored, most notably the income level of the participants.",
+      "zh": "有几个因素被忽略了，其中尤其值得注意的是参与者的收入水平。"
+    }
+  ],
+  "weakness": [
+    {
+      "for": [
+        "薄弱之处"
+      ],
+      "en": "The main weakness of this study is its very small sample size.",
+      "zh": "这项研究的主要薄弱之处是样本量太小。"
+    }
+  ],
+  "flaw": [
+    {
+      "for": [
+        "缺陷"
+      ],
+      "en": "A serious flaw in the experimental design undermines the authors' main conclusion.",
+      "zh": "实验设计中的一个严重缺陷削弱了作者的主要结论。"
+    }
+  ],
+  "reschedule": [
+    {
+      "for": [
+        "改约；重新安排时间"
+      ],
+      "en": "I need to reschedule my dental appointment for next Tuesday afternoon.",
+      "zh": "我需要把看牙的预约改到下周二下午。"
+    }
+  ],
+  "reimbursement": [
+    {
+      "for": [
+        "报销；费用偿还"
+      ],
+      "en": "Send your clinic receipt to the insurance company to request reimbursement.",
+      "zh": "把诊所收据寄给保险公司，申请报销。"
+    },
+    {
+      "for": [
+        "赔偿款（费用返还）"
+      ],
+      "en": "The warehouse lost twenty units, so we requested a reimbursement.",
+      "zh": "仓库丢失了二十件货，因此我们申请了赔偿。"
+    }
+  ],
+  "policyholder": [
+    {
+      "for": [
+        "投保人；保单持有人"
+      ],
+      "en": "As the policyholder, she can add her children to the health plan.",
+      "zh": "作为投保人，她可以把孩子加入这份健康保险计划。"
+    }
+  ],
+  "significance": [
+    {
+      "for": [
+        "重要性；研究意义"
+      ],
+      "en": "The authors explain the significance of their research for future climate policy.",
+      "zh": "作者阐述了他们的研究对未来气候政策的重要意义。"
+    }
+  ],
+  "findings": [
+    {
+      "for": [
+        "研究发现"
+      ],
+      "en": "Our findings suggest that regular sleep improves memory in university students.",
+      "zh": "我们的研究结果表明，规律睡眠能改善大学生的记忆力。"
+    }
+  ],
+  "limitation": [
+    {
+      "for": [
+        "局限性"
+      ],
+      "en": "One limitation of this study is its relatively small sample size.",
+      "zh": "本研究的一个局限是样本量相对较小。"
+    }
+  ],
+  "propose": [
+    {
+      "for": [
+        "提出"
+      ],
+      "en": "We propose a new model to explain how consumers make online decisions.",
+      "zh": "我们提出了一个新模型，用来解释消费者如何在网上做决策。"
+    }
+  ],
+  "demonstrate": [
+    {
+      "for": [
+        "证明；展示"
+      ],
+      "en": "The results demonstrate that the new method is more accurate than earlier ones.",
+      "zh": "结果证明，新方法比以往的方法更准确。"
+    }
+  ],
+  "rationale": [
+    {
+      "for": [
+        "基本理由；研究依据"
+      ],
+      "en": "The introduction explains the rationale for choosing this particular research design.",
+      "zh": "引言部分说明了选择这一特定研究设计的依据。"
+    }
+  ],
+  "overdose": [
+    {
+      "for": [
+        "用药过量"
+      ],
+      "en": "The nurse warned him that taking extra pills could cause an overdose.",
+      "zh": "护士提醒他，多吃药片可能会导致用药过量。"
+    }
+  ],
+  "appointment": [
+    {
+      "for": [
+        "预约；约诊"
+      ],
+      "en": "I made an appointment to see the doctor on Friday morning.",
+      "zh": "我预约了周五上午去看医生。"
+    }
+  ],
+  "seminar": [
+    {
+      "for": [
+        "研讨课"
+      ],
+      "en": "Each student must lead one discussion in the weekly history seminar.",
+      "zh": "每名学生都必须在每周的历史研讨课上主持一次讨论。"
+    }
+  ],
+  "dissertation": [
+    {
+      "for": [
+        "学位论文；博士论文"
+      ],
+      "en": "She spent a year researching and writing her doctoral dissertation.",
+      "zh": "她花了一年时间研究并撰写博士论文。"
+    }
+  ],
+  "HttpOnly": [
+    {
+      "for": [
+        "仅限 HTTP 访问属性"
+      ],
+      "en": "Set the HttpOnly flag so scripts cannot read the session cookie.",
+      "zh": "为会话 Cookie 启用禁止脚本访问标志，防止脚本读取它。"
+    }
+  ],
+  "triage": [
+    {
+      "for": [
+        "分类研判；分级处理"
+      ],
+      "en": "Analysts triage security alerts to decide which threats need attention first.",
+      "zh": "分析师对安全告警进行分类研判，以确定哪些威胁需要优先处理。"
+    },
+    {
+      "for": [
+        "分级处理；分诊排序"
+      ],
+      "en": "I had to triage dozens of bug reports before the launch.",
+      "zh": "上线前我必须对几十个缺陷报告进行分级处理。"
+    }
+  ],
+  "y-axis": [
+    {
+      "for": [
+        "纵轴；Y轴"
+      ],
+      "en": "The y-axis shows response time, measured in milliseconds, for each model.",
+      "zh": "纵轴表示各个模型的响应时间，以毫秒为单位。"
+    }
+  ],
+  "caveat": [
+    {
+      "for": [
+        "注意事项；限定说明"
+      ],
+      "en": "One caveat is that our sample included only students from one university.",
+      "zh": "需要说明的一点是，我们的样本只包括一所大学的学生。"
+    }
+  ],
+  "rebuttal": [
+    {
+      "for": [
+        "答辩；反驳回应"
+      ],
+      "en": "Our rebuttal addresses each concern raised by the reviewers in detail.",
+      "zh": "我们的答辩详细回应了审稿人提出的每一项疑虑。"
+    }
+  ],
+  "forfeiture": [
+    {
+      "for": [
+        "没收；权利丧失"
+      ],
+      "en": "A serious breach of the lease may result in forfeiture of the deposit.",
+      "zh": "严重违反租约可能导致押金被没收。"
+    }
+  ],
+  "enforcement": [
+    {
+      "for": [
+        "强制执行；执法"
+      ],
+      "en": "The creditor asked the court for enforcement of the unpaid judgment.",
+      "zh": "债权人请求法院强制执行这项尚未履行的判决。"
+    }
+  ],
+  "retraction": [
+    {
+      "for": [
+        "撤稿；撤回声明"
+      ],
+      "en": "The journal issued a retraction after the authors admitted their data were unreliable.",
+      "zh": "作者承认数据不可靠后，该期刊发布了撤稿声明。"
+    }
+  ],
+  "soundness": [
+    {
+      "for": [
+        "严谨性；合理性"
+      ],
+      "en": "Reviewers questioned the soundness of the methodology used in the study.",
+      "zh": "审稿人对该研究所用方法的严谨性提出了质疑。"
+    }
+  ],
+  "plausibly": [
+    {
+      "for": [
+        "似乎合理地；可能地"
+      ],
+      "en": "The observed difference could plausibly be explained by variations in sample size.",
+      "zh": "观察到的差异可以合理地用样本量的不同来解释。"
+    }
+  ],
+  "injury": [
+    {
+      "for": [
+        "受伤；损伤"
+      ],
+      "en": "Does your travel insurance cover medical treatment if you suffer an injury?",
+      "zh": "如果你受伤了，你的旅行保险能报销医疗费用吗？"
+    }
+  ],
+  "registration": [
+    {
+      "for": [
+        "注册登记；选课注册"
+      ],
+      "en": "Course registration for the spring semester opens online next Monday morning.",
+      "zh": "春季学期的选课下周一上午在网上开放。"
+    }
+  ],
+  "prerequisite": [
+    {
+      "for": [
+        "先修课程；先决条件"
+      ],
+      "en": "Introductory statistics is a prerequisite for this advanced research methods course.",
+      "zh": "统计学入门是这门高级研究方法课的先修课程。"
+    }
+  ],
+  "scrutinize": [
+    {
+      "for": [
+        "仔细审查"
+      ],
+      "en": "Reviewers will scrutinize your methods and data before accepting the paper.",
+      "zh": "审稿人会在接收论文前仔细审查你的方法和数据。"
+    }
+  ],
+  "validity": [
+    {
+      "for": [
+        "效度；有效性"
+      ],
+      "en": "The researchers tested the validity of their new anxiety questionnaire.",
+      "zh": "研究人员检验了他们新编焦虑问卷的效度。"
+    }
+  ],
+  "reliability": [
+    {
+      "for": [
+        "信度；可靠性"
+      ],
+      "en": "Repeated testing over two weeks confirmed the reliability of the scale.",
+      "zh": "为期两周的重复测试证实了该量表的信度。"
+    }
+  ],
+  "parameterize": [
+    {
+      "for": [
+        "参数化"
+      ],
+      "en": "We parameterize the curve using only two variables, height and width.",
+      "zh": "我们仅用高度和宽度两个变量对这条曲线进行参数化。"
+    }
+  ],
+  "denote": [
+    {
+      "for": [
+        "表示；记作"
+      ],
+      "en": "Let the symbol n denote the total number of participants.",
+      "zh": "用符号 n 表示受试者总人数。"
+    }
+  ],
+  "likelihood": [
+    {
+      "for": [
+        "似然；可能性"
+      ],
+      "en": "We estimate the parameters by maximizing the likelihood of the observed data.",
+      "zh": "我们通过使观测数据的似然最大化来估计参数。"
+    }
+  ],
+  "modification": [
+    {
+      "for": [
+        "修改"
+      ],
+      "en": "Any modification to the contract must be agreed in writing by both parties.",
+      "zh": "对合同的任何修改都必须经双方书面同意。"
+    }
+  ],
+  "ophthalmologist": [
+    {
+      "for": [
+        "眼科医生"
+      ],
+      "en": "The ophthalmologist examined my retina and checked the pressure in both eyes.",
+      "zh": "眼科医生检查了我的视网膜，还测了双眼的眼压。"
+    }
+  ],
+  "CAC": [
+    {
+      "for": [
+        "获客成本"
+      ],
+      "en": "Our referral program cut CAC while still attracting plenty of loyal customers.",
+      "zh": "我们的推荐计划降低了获客成本，同时仍吸引来大量忠实客户。"
+    }
+  ],
+  "checklist": [
+    {
+      "for": [
+        "任务清单"
+      ],
+      "en": "New users complete a short checklist to set up their accounts quickly.",
+      "zh": "新用户完成一份简短的任务清单，即可快速设置好账户。"
+    }
+  ],
+  "abandonment": [
+    {
+      "for": [
+        "中途放弃"
+      ],
+      "en": "Simplifying the payment form reduced cart abandonment by nearly twenty percent.",
+      "zh": "简化支付表单后，购物车中途放弃率降低了近百分之二十。"
+    }
+  ],
+  "add-on": [
+    {
+      "for": [
+        "附加项；增购功能"
+      ],
+      "en": "Customers can buy the analytics add-on to unlock more detailed reports.",
+      "zh": "客户可以购买分析功能附加项，解锁更详细的报告。"
+    }
+  ],
+  "checkout": [
+    {
+      "for": [
+        "结账；结算页"
+      ],
+      "en": "Many shoppers leave at checkout when unexpected shipping fees suddenly appear.",
+      "zh": "结算页上突然出现意料之外的运费时，许多购物者会就此离开。"
+    }
+  ],
+  "fatigue": [
+    {
+      "for": [
+        "疲劳；乏力"
+      ],
+      "en": "Constant fatigue can be a warning sign of anemia or thyroid problems.",
+      "zh": "持续疲劳可能是贫血或甲状腺问题的警示信号。"
+    }
+  ],
+  "blister": [
+    {
+      "for": [
+        "水泡"
+      ],
+      "en": "A painful blister formed on my heel after the long run.",
+      "zh": "长跑之后，我的脚后跟起了一个很疼的水泡。"
+    }
+  ],
+  "lucrative": [
+    {
+      "for": [
+        "利润丰厚的"
+      ],
+      "en": "The tech giant signed a lucrative deal to stream live football matches.",
+      "zh": "这家科技巨头签下了一笔利润丰厚的足球赛事直播协议。"
+    }
+  ],
+  "tangible": [
+    {
+      "for": [
+        "切实的；有形的"
+      ],
+      "en": "Voters are demanding tangible progress on housing, not just more promises.",
+      "zh": "选民要求在住房问题上看到切实进展，而不只是更多承诺。"
+    }
+  ],
+  "profound": [
+    {
+      "for": [
+        "深远的；深刻的"
+      ],
+      "en": "The rise of social media has had a profound impact on journalism.",
+      "zh": "社交媒体的兴起对新闻业产生了深远的影响。"
+    }
+  ],
+  "shake-up": [
+    {
+      "for": [
+        "重大改组"
+      ],
+      "en": "The prime minister announced a major cabinet shake-up after the election defeat.",
+      "zh": "选举失利后，首相宣布对内阁进行重大改组。"
+    }
+  ],
+  "downturn": [
+    {
+      "for": [
+        "经济下行；低迷"
+      ],
+      "en": "Many small businesses closed during the economic downturn last year.",
+      "zh": "去年经济低迷期间，许多小企业倒闭了。"
+    }
+  ],
+  "front-runner": [
+    {
+      "for": [
+        "领跑者；热门人选"
+      ],
+      "en": "Polls show the former mayor is the front-runner in the presidential race.",
+      "zh": "民调显示，这位前市长在总统竞选中处于领跑位置。"
+    }
+  ],
+  "valuation": [
+    {
+      "for": [
+        "估值"
+      ],
+      "en": "The tech startup reached a valuation of two billion dollars last month.",
+      "zh": "这家科技初创公司上个月估值达到了二十亿美元。"
+    }
+  ],
+  "multilateral": [
+    {
+      "for": [
+        "多边的"
+      ],
+      "en": "World leaders called for multilateral talks involving all countries in the region.",
+      "zh": "各国领导人呼吁举行该地区所有国家参与的多边会谈。"
+    }
+  ],
+  "annexation": [
+    {
+      "for": [
+        "吞并；兼并"
+      ],
+      "en": "Many nations condemned the annexation of the territory as illegal.",
+      "zh": "许多国家谴责吞并该领土的行为是非法的。"
+    }
+  ],
+  "amortization": [
+    {
+      "for": [
+        "摊销"
+      ],
+      "en": "Amortization spreads the cost of the software license over five years.",
+      "zh": "摊销将这项软件许可的成本分摊到五年内。"
+    }
+  ],
+  "inventory": [
+    {
+      "for": [
+        "存货；库存"
+      ],
+      "en": "The retailer reduced the book value of its unsold inventory.",
+      "zh": "这家零售商调低了未售出存货的账面价值。"
+    }
+  ],
+  "renewal": [
+    {
+      "for": [
+        "续借；续期"
+      ],
+      "en": "The library allows one online renewal if nobody else has requested the book.",
+      "zh": "如果没有其他人预约这本书，图书馆允许在网上续借一次。"
+    }
+  ],
+  "mark-to-market": [
+    {
+      "for": [
+        "按市值计价；盯市"
+      ],
+      "en": "Under mark-to-market rules, the fund must report losses as prices fall.",
+      "zh": "根据盯市规则，价格下跌时基金必须确认并报告亏损。"
+    }
+  ],
+  "spin-off": [
+    {
+      "for": [
+        "分拆上市；分拆"
+      ],
+      "en": "The spin-off turned the chip division into a separately listed company.",
+      "zh": "这次分拆使芯片部门成为一家独立上市的公司。"
+    }
+  ],
+  "annotation": [
+    {
+      "for": [
+        "标注；注释"
+      ],
+      "en": "Manual annotation of the dataset took three trained students two months.",
+      "zh": "三名受过培训的学生花了两个月对该数据集进行人工标注。"
+    }
+  ],
+  "p-value": [
+    {
+      "for": [
+        "P值"
+      ],
+      "en": "A p-value below 0.05 is often considered statistically significant.",
+      "zh": "P值低于0.05通常被认为具有统计学显著性。"
+    }
+  ],
+  "outperform": [
+    {
+      "for": [
+        "性能优于；胜过"
+      ],
+      "en": "Our proposed method consistently outperforms existing baselines on all three datasets.",
+      "zh": "我们提出的方法在全部三个数据集上的表现始终优于现有基线方法。",
+      "form": "outperforms"
+    }
+  ],
+  "precision": [
+    {
+      "for": [
+        "精确率；精度"
+      ],
+      "en": "The classifier achieved high precision, producing very few false positive predictions.",
+      "zh": "该分类器的精确率很高，产生的假阳性预测极少。"
+    }
+  ],
+  "accuracy": [
+    {
+      "for": [
+        "准确率；准确性"
+      ],
+      "en": "The model reached an accuracy of 92 percent on the test set.",
+      "zh": "该模型在测试集上的准确率达到了92%。"
+    }
+  ],
+  "future-proof": [
+    {
+      "for": [
+        "经得起未来考验的；面向未来"
+      ],
+      "en": "A future-proof design lets us add new features without rebuilding everything.",
+      "zh": "经得起未来考验的设计让我们无需推倒重来就能添加新功能。"
+    }
+  ],
+  "spearhead": [
+    {
+      "for": [
+        "牵头，带头推动"
+      ],
+      "en": "I was asked to spearhead our expansion into Southeast Asia.",
+      "zh": "公司让我牵头开拓东南亚市场。"
+    }
+  ],
+  "orchestrate": [
+    {
+      "for": [
+        "统筹，精心协调"
+      ],
+      "en": "My job was to orchestrate a product launch across four time zones.",
+      "zh": "我的任务是统筹一场横跨四个时区的产品发布。"
+    }
+  ],
+  "accomplishment": [
+    {
+      "for": [
+        "成就，业绩"
+      ],
+      "en": "My proudest accomplishment was rescuing a delayed client project.",
+      "zh": "我最自豪的成绩是挽救了一个延期的客户项目。"
+    }
+  ],
+  "milestone": [
+    {
+      "for": [
+        "里程碑，重要节点"
+      ],
+      "en": "Becoming team lead was a major milestone in my professional journey.",
+      "zh": "升任团队主管是我职业历程中的一个重要节点。"
+    }
+  ],
+  "versatile": [
+    {
+      "for": [
+        "多面手的，适应力强的"
+      ],
+      "en": "Startup life made me versatile enough to handle sales and support.",
+      "zh": "创业公司的历练让我成了销售和客服都能扛的多面手。"
+    }
+  ],
+  "ownership": [
+    {
+      "for": [
+        "主人翁意识，责任担当"
+      ],
+      "en": "I took ownership of the failing campaign and rebuilt its strategy.",
+      "zh": "我主动扛起那场效果不佳的营销活动，重做了策略。"
+    }
+  ],
+  "differentiator": [
+    {
+      "for": [
+        "差异化优势"
+      ],
+      "en": "Fluency in Japanese became my key differentiator in the hiring process.",
+      "zh": "流利的日语成了我在招聘中的关键加分项。"
+    }
+  ],
+  "prioritize": [
+    {
+      "for": [
+        "按轻重缓急排序，优先处理"
+      ],
+      "en": "I had to prioritize critical bugs over new feature requests.",
+      "zh": "我必须把严重缺陷排在新功能需求之前处理。"
+    }
+  ],
+  "setback": [
+    {
+      "for": [
+        "挫折，受阻"
+      ],
+      "en": "The vendor's withdrawal was a major setback for our launch plan.",
+      "zh": "供应商退出让我们的发布计划严重受挫。"
+    }
+  ],
+  "troubleshoot": [
+    {
+      "for": [
+        "排查并解决故障"
+      ],
+      "en": "I stayed overnight to troubleshoot the server crash with our engineers.",
+      "zh": "我通宵与工程师一起排查服务器崩溃问题。"
+    }
+  ],
+  "escalate": [
+    {
+      "for": [
+        "上报；使升级"
+      ],
+      "en": "I chose to escalate the security issue to our director immediately.",
+      "zh": "我选择立即将这一安全问题上报总监。"
+    }
+  ],
+  "empower": [
+    {
+      "for": [
+        "赋能；授权"
+      ],
+      "en": "I empower engineers to make design decisions within clear guardrails.",
+      "zh": "我让工程师在明确的边界内自主做设计决策。"
+    }
+  ],
+  "unblock": [
+    {
+      "for": [
+        "扫除障碍；解除阻塞"
+      ],
+      "en": "My main job as lead is to unblock developers quickly.",
+      "zh": "作为负责人，我的主要职责是迅速为开发人员扫清障碍。"
+    }
+  ],
+  "accountability": [
+    {
+      "for": [
+        "责任担当；问责"
+      ],
+      "en": "Clear owners for each KPI strengthened accountability across the department.",
+      "zh": "每项KPI明确到人，强化了全部门的责任意识。"
+    }
+  ],
+  "facilitate": [
+    {
+      "for": [
+        "引导；主持推进"
+      ],
+      "en": "I often facilitate retrospectives so quieter members can speak up.",
+      "zh": "我常主持复盘会，让较内向的成员也能发言。"
+    }
+  ],
+  "mediate": [
+    {
+      "for": [
+        "调解；斡旋"
+      ],
+      "en": "I stepped in to mediate a dispute between product and operations.",
+      "zh": "我出面调解了产品与运营部门之间的争执。"
+    }
+  ],
+  "one-on-one": [
+    {
+      "for": [
+        "一对一面谈"
+      ],
+      "en": "I use each weekly one-on-one to discuss growth and obstacles.",
+      "zh": "我利用每周的单独面谈讨论成长与困难。"
+    }
+  ],
+  "bandwidth": [
+    {
+      "for": [
+        "精力；可投入的时间（口语）"
+      ],
+      "en": "Before committing, I checked whether the team had enough bandwidth.",
+      "zh": "在承诺之前，我先确认团队是否有足够的人手和时间。"
+    }
+  ],
+  "silo": [
+    {
+      "for": [
+        "部门壁垒；信息孤岛"
+      ],
+      "en": "Each region operated in a silo until we introduced shared dashboards.",
+      "zh": "在我们引入共享看板之前，各区域一直各自为政。"
+    }
+  ],
+  "workaround": [
+    {
+      "for": [
+        "变通方案；临时解法"
+      ],
+      "en": "Engineers offered a temporary workaround while building the permanent fix.",
+      "zh": "工程师在开发彻底修复方案期间，先提供了临时绕行办法。"
+    }
+  ],
+  "roadmap": [
+    {
+      "for": [
+        "路线图；发展规划"
+      ],
+      "en": "We revised the product roadmap after reviewing feedback from enterprise clients.",
+      "zh": "研究企业客户反馈后，我们调整了产品发展规划。"
+    }
+  ],
+  "timeline": [
+    {
+      "for": [
+        "时间表；进度安排"
+      ],
+      "en": "I negotiated a realistic timeline with the client before committing resources.",
+      "zh": "投入资源前，我与客户协商出了切实可行的进度安排。"
+    }
+  ],
+  "kickoff": [
+    {
+      "for": [
+        "启动（会）"
+      ],
+      "en": "During the kickoff, we aligned on goals, roles, and success metrics.",
+      "zh": "在启动会上，我们就目标、分工和成功指标达成了一致。"
+    }
+  ],
+  "iterate": [
+    {
+      "for": [
+        "迭代改进"
+      ],
+      "en": "We launched a basic version to iterate quickly using real feedback.",
+      "zh": "我们先推出基础版本，以便依据真实反馈快速改进。"
+    }
+  ],
+  "sign-off": [
+    {
+      "for": [
+        "签字批准；最终认可"
+      ],
+      "en": "We needed final sign-off from compliance before publishing the campaign.",
+      "zh": "发布营销活动前，我们需要合规部门的最终批准。"
+    }
+  ],
+  "rollback": [
+    {
+      "for": [
+        "回滚；撤销发布"
+      ],
+      "en": "The immediate rollback restored service while we investigated the crash.",
+      "zh": "立即回退版本恢复了服务，同时我们继续调查崩溃原因。"
+    }
+  ],
+  "firefighting": [
+    {
+      "for": [
+        "救火式应急处理"
+      ],
+      "en": "Clearer processes moved our team from constant firefighting to proactive planning.",
+      "zh": "更清晰的流程让团队从疲于救火转向主动规划。"
+    }
+  ],
+  "roadblock": [
+    {
+      "for": [
+        "障碍；阻碍进展的问题"
+      ],
+      "en": "Our biggest roadblock is waiting for legal approval of the contract.",
+      "zh": "我们最大的卡点是等待法务批准合同。"
+    }
+  ],
+  "quantify": [
+    {
+      "for": [
+        "量化"
+      ],
+      "en": "Always quantify your impact when describing achievements in an interview.",
+      "zh": "面试中描述成就时，一定要用数字说明你的影响。"
+    }
+  ],
+  "articulate": [
+    {
+      "for": [
+        "清晰表达；阐明"
+      ],
+      "en": "Can you articulate why this investment matters to our customers?",
+      "zh": "你能清楚说明这项投资为何对客户很重要吗？"
+    }
+  ],
+  "recap": [
+    {
+      "for": [
+        "简要回顾；复述要点"
+      ],
+      "en": "Let me quickly recap the three decisions we made today.",
+      "zh": "我快速回顾一下今天做出的三项决定。"
+    }
+  ],
+  "headline": [
+    {
+      "for": [
+        "核心信息；要闻式结论"
+      ],
+      "en": "The headline is that revenue grew while support costs fell.",
+      "zh": "最重要的信息是：收入增长了，客服成本下降了。"
+    }
+  ],
+  "mitigate": [
+    {
+      "for": [
+        "缓解；降低风险"
+      ],
+      "en": "Adding a backup supplier would mitigate the risk of shortages.",
+      "zh": "增加一家备用供应商可降低缺货风险。"
+    }
+  ],
+  "actionable": [
+    {
+      "for": [
+        "可执行的；可落地的"
+      ],
+      "en": "The board wants actionable recommendations, not another long market report.",
+      "zh": "董事会要的是能落地的建议，而不是又一份冗长的市场报告。"
+    }
+  ],
+  "counteroffer": [
+    {
+      "for": [
+        "还价；挽留报价"
+      ],
+      "en": "I sent a polite counteroffer requesting a higher starting figure.",
+      "zh": "我礼貌地提出了还价，要求更高的起薪。"
+    }
+  ],
+  "cliff": [
+    {
+      "for": [
+        "归属等待期；悬崖期"
+      ],
+      "en": "Nothing vests until you pass the one-year cliff.",
+      "zh": "熬过一年的最短等待期之前，股权一股也不归属。"
+    }
+  ],
+  "stipend": [
+    {
+      "for": [
+        "定额补贴；津贴"
+      ],
+      "en": "Remote staff receive a monthly stipend for internet costs.",
+      "zh": "远程员工每月可领取网费补贴。"
+    }
+  ],
+  "calibration": [
+    {
+      "for": [
+        "绩效校准"
+      ],
+      "en": "Managers meet for calibration to keep ratings consistent across teams.",
+      "zh": "经理们开会对齐评分，确保各团队打分尺度一致。"
+    }
+  ],
+  "rubric": [
+    {
+      "for": [
+        "评分标准"
+      ],
+      "en": "The hiring panel scores every candidate against the same rubric.",
+      "zh": "招聘小组按照同一套打分细则评价每位候选人。"
+    }
+  ],
+  "visibility": [
+    {
+      "for": [
+        "曝光度；能见度"
+      ],
+      "en": "Presenting to executives gave my work the visibility it needed.",
+      "zh": "向高管汇报让我的工作得到了应有的关注。"
+    }
+  ],
+  "sponsorship": [
+    {
+      "for": [
+        "高层提携"
+      ],
+      "en": "Without executive sponsorship, strong performers can stall at middle levels.",
+      "zh": "缺少高层力挺，优秀员工也可能卡在中层。"
+    }
+  ],
+  "mentorship": [
+    {
+      "for": [
+        "导师指导"
+      ],
+      "en": "Structured mentorship helped me navigate my first year as a manager.",
+      "zh": "系统的导师辅导帮我度过了担任经理的第一年。"
+    }
+  ],
+  "headcount": [
+    {
+      "for": [
+        "编制名额"
+      ],
+      "en": "The director could not approve another senior role without extra headcount.",
+      "zh": "没有新增编制，总监无法再批一个高级岗位。"
+    }
+  ],
+  "onboarding": [
+    {
+      "for": [
+        "入职引导；新员工融入流程"
+      ],
+      "en": "A structured onboarding helps new employees feel confident much faster.",
+      "zh": "系统化的新人融入流程能让员工更快建立信心。"
+    }
+  ],
+  "shortlist": [
+    {
+      "for": [
+        "入围名单；将…列入候选"
+      ],
+      "en": "Only five applicants made the shortlist for the director role.",
+      "zh": "只有五名申请者进入了总监岗位的最终候选名单。"
+    }
+  ],
+  "headhunter": [
+    {
+      "for": [
+        "猎头"
+      ],
+      "en": "A headhunter contacted me about a regional leadership position.",
+      "zh": "一位猎寻顾问联系我，推荐一个区域管理职位。"
+    }
+  ],
+  "debrief": [
+    {
+      "for": [
+        "面试复盘会；事后汇总"
+      ],
+      "en": "The interviewers will meet for a debrief on Friday afternoon.",
+      "zh": "面试官们将在周五下午开会汇总评价。"
+    }
+  ],
+  "scorecard": [
+    {
+      "for": [
+        "面试评分表"
+      ],
+      "en": "Each interviewer fills out a scorecard right after the meeting.",
+      "zh": "每位面试官在会面结束后立即填写评分表。"
+    }
+  ],
+  "win-win": [
+    {
+      "for": [
+        "双赢的"
+      ],
+      "en": "A flexible start date could be a win-win for both sides.",
+      "zh": "灵活的入职日期对双方来说可能是两全其美。"
+    }
+  ],
+  "storefront": [
+    {
+      "for": [
+        "网店门面；线上店铺"
+      ],
+      "en": "A clean storefront helps first-time visitors trust an unfamiliar overseas seller.",
+      "zh": "简洁的店铺门面能让首次访客信任陌生的海外卖家。"
+    }
+  ],
+  "SKU": [
+    {
+      "for": [
+        "库存单位；单品编码"
+      ],
+      "en": "Each color and size needs its own SKU for accurate tracking.",
+      "zh": "每种颜色和尺码都需要独立的单品编码，才能准确追踪。"
+    }
+  ],
+  "merchandising": [
+    {
+      "for": [
+        "商品陈列与营销策划"
+      ],
+      "en": "Smart merchandising places seasonal bestsellers where shoppers notice them first.",
+      "zh": "巧妙的商品陈列会把应季爆款放在顾客最先注意到的位置。"
+    }
+  ],
+  "CPC": [
+    {
+      "for": [
+        "单次点击费用"
+      ],
+      "en": "Rising competition pushed our average CPC up by thirty percent.",
+      "zh": "竞争加剧使我们的平均单次点击费用上涨了30%。"
+    }
+  ],
+  "CPM": [
+    {
+      "for": [
+        "千次展示费用"
+      ],
+      "en": "Expect CPM to surge during Black Friday across most social platforms.",
+      "zh": "黑色星期五期间，多数社交平台的千次展示费用预计会飙升。"
+    }
+  ],
+  "retargeting": [
+    {
+      "for": [
+        "再营销；重定向广告"
+      ],
+      "en": "Smart retargeting brought back shoppers who left without buying anything.",
+      "zh": "精准的再营销把没下单就离开的顾客拉了回来。"
+    }
+  ],
+  "incrementality": [
+    {
+      "for": [
+        "增量效果；增量性"
+      ],
+      "en": "We measured incrementality by withholding ads from a control group.",
+      "zh": "我们通过对一个对照组停投广告，来衡量真实的新增贡献。"
+    }
+  ],
+  "upsell": [
+    {
+      "for": [
+        "向上销售；升级推销"
+      ],
+      "en": "We upsell the larger battery pack right on the product page.",
+      "zh": "我们直接在商品页引导买家升级到大容量电池组。"
+    }
+  ],
+  "cross-sell": [
+    {
+      "for": [
+        "交叉销售；搭配推荐"
+      ],
+      "en": "Smart widgets cross-sell phone cases whenever someone adds a charger.",
+      "zh": "买家把充电器加入购物车时，智能组件会顺势推荐手机壳。"
+    }
+  ],
+  "markdown": [
+    {
+      "for": [
+        "降价；减价幅度"
+      ],
+      "en": "We scheduled a 30% markdown on winter jackets in February.",
+      "zh": "我们安排二月份将冬季外套下调30%出清。"
+    }
+  ],
+  "scarcity": [
+    {
+      "for": [
+        "稀缺感；稀缺营销"
+      ],
+      "en": "Showing only five units left uses scarcity to speed decisions.",
+      "zh": "显示仅剩五件，是利用货少效应催促下单。"
+    }
+  ],
+  "prototype": [
+    {
+      "for": [
+        "原型样机；手板"
+      ],
+      "en": "The second prototype fixed the loose hinge and weak latch.",
+      "zh": "第二版手板解决了铰链松动和卡扣不牢的问题。"
+    }
+  ],
+  "rework": [
+    {
+      "for": [
+        "返工"
+      ],
+      "en": "The plant agreed to cover rework on all scratched panels.",
+      "zh": "工厂同意承担所有划伤面板的返工费用。"
+    }
+  ],
+  "overstock": [
+    {
+      "for": [
+        "库存积压；超量库存"
+      ],
+      "en": "A flash sale helped us unload overstock from last winter.",
+      "zh": "一场限时特卖帮我们出清了去年冬季的积压货。"
+    }
+  ],
+  "FOB": [
+    {
+      "for": [
+        "装运港船上交货"
+      ],
+      "en": "The supplier quoted FOB Shenzhen, so we pay the sea leg.",
+      "zh": "供应商报的是深圳装运港船上交货价，因此海运段费用由我们承担。"
+    }
+  ],
+  "CIF": [
+    {
+      "for": [
+        "成本加保险费加运费"
+      ],
+      "en": "A CIF quote already includes marine insurance to the destination port.",
+      "zh": "到岸价报价已包含运抵目的港的海运保险。"
+    }
+  ],
+  "demurrage": [
+    {
+      "for": [
+        "滞期费；滞港费"
+      ],
+      "en": "The port charged demurrage because our container sat beyond free time.",
+      "zh": "由于我们的货柜超过免费堆存期仍未提走，港口收取了滞港费。"
+    }
+  ],
+  "tariff": [
+    {
+      "for": [
+        "关税；关税税率"
+      ],
+      "en": "A sudden tariff increase forced us to source from Vietnam instead.",
+      "zh": "关税突然上调，迫使我们改从越南采购。"
+    }
+  ],
+  "chargeback": [
+    {
+      "for": [
+        "信用卡拒付"
+      ],
+      "en": "We provided tracking proof to dispute the chargeback from the bank.",
+      "zh": "我们提供了物流追踪凭证，对银行的拒付提出异议。"
+    }
+  ],
+  "payout": [
+    {
+      "for": [
+        "打款；提现到账"
+      ],
+      "en": "Your next payout will reach the bank account on Friday.",
+      "zh": "您的下一笔款项将于周五到达银行账户。"
+    }
+  ],
+  "hedging": [
+    {
+      "for": [
+        "套期保值；对冲"
+      ],
+      "en": "Our finance team uses hedging to protect margins from currency swings.",
+      "zh": "财务团队通过对冲操作保护利润免受币值波动影响。"
+    }
+  ],
+  "KYC": [
+    {
+      "for": [
+        "了解你的客户；实名认证"
+      ],
+      "en": "Please upload your business license to complete KYC verification.",
+      "zh": "请上传营业执照以完成实名认证审核。"
+    }
+  ],
+  "counterfeit": [
+    {
+      "for": [
+        "假冒的；假货"
+      ],
+      "en": "Amazon permanently bans sellers who ship counterfeit goods to buyers.",
+      "zh": "亚马逊会永久封禁向买家发送假货的卖家。"
+    }
+  ],
+  "snip": [
+    {
+      "for": [
+        "n. 便宜货；剪；vt. 剪断"
+      ],
+      "en": "At half the normal price, this laptop is a snip.",
+      "zh": "这台笔记本电脑只卖正常价格的一半，真是超值便宜货。"
+    }
+  ],
+  "solvent": [
+    {
+      "for": [
+        "adj. 有偿付能力的，不负债的；溶解的；n. 溶酶， 溶剂； 解决方法"
+      ],
+      "en": "The firm remains solvent and can pay all its debts.",
+      "zh": "这家公司仍有偿付能力，能够清偿全部债务。"
+    }
+  ],
+  "server": [
+    {
+      "for": [
+        "n. 服务器；侍者；发球员"
+      ],
+      "en": "Our email server crashed, so nobody could send messages this morning.",
+      "zh": "我们的电子邮件服务器崩溃了，所以今天上午没人能发邮件。"
+    }
+  ],
+  "kickout": [
+    {
+      "for": [
+        "n. 解雇；撵走；踢球出界"
+      ],
+      "en": "The sudden kickout of the sales manager surprised all the staff.",
+      "zh": "销售经理突然被解雇，全体员工都很吃惊。"
+    }
+  ],
+  "kite": [
+    {
+      "for": [
+        "v. 使用骗钱；n. 风筝；鸢"
+      ],
+      "en": "He tried to kite checks between two banks for quick cash.",
+      "zh": "他试图在两家银行之间开空头支票套取现金。"
+    }
+  ],
+  "reassessment": [
+    {
+      "for": [
+        "n. 再估价； 再鉴定"
+      ],
+      "en": "The owner requested a reassessment of the property's taxable value.",
+      "zh": "业主要求对该房产的应税价值重新评估。"
+    }
+  ],
+  "rebound": [
+    {
+      "for": [
+        "v. 回升； 弹回， 跳回；n. 复兴； 振作"
+      ],
+      "en": "Share prices began to rebound after last month's sharp fall.",
+      "zh": "股价在上个月大跌之后开始回升。"
+    }
+  ],
+  "viability": [
+    {
+      "for": [
+        "n. 盈利能力"
+      ],
+      "en": "The bank questioned the long-term viability of the loss-making business.",
+      "zh": "银行质疑这家亏损企业长期的盈利能力。"
+    }
+  ],
+  "haemorrhage": [
+    {
+      "for": [
+        "n. 出血；（人员、资金的）大量流失；v. 大出血；大量流失"
+      ],
+      "en": "The firm suffered a haemorrhage of skilled staff after the merger.",
+      "zh": "合并之后，这家公司的熟练员工大量流失。"
+    }
+  ],
+  "quotation": [
+    {
+      "for": [
+        "n. 引用, 引述；引文, 引语, 语录；时价, 报价, 行情"
+      ],
+      "en": "Please send us a quotation for 500 office chairs.",
+      "zh": "请给我们发一份500把办公椅的报价单。"
+    },
+    {
+      "for": [
+        "n. 引用， 引证； 引文， 引语， 语录； 商业行情； 估价； 报价， 牌价， 行情， 报价单， 股票牌价"
+      ],
+      "en": "Please send us a quotation for 500 office chairs.",
+      "zh": "请给我们发一份500把办公椅的报价单。"
+    }
+  ],
+  "racket": [
+    {
+      "for": [
+        "n. 敲诈， 勒索， 诈骗； 喧嚷， 吵闹； 球拍"
+      ],
+      "en": "Police uncovered a racket that cheated investors out of millions.",
+      "zh": "警方破获了一个骗取投资者数百万元的诈骗团伙。"
+    }
+  ],
+  "closure": [
+    {
+      "for": [
+        "n. 停业"
+      ],
+      "en": "The factory closure left hundreds of workers without jobs.",
+      "zh": "工厂停业使数百名工人失去了工作。"
+    }
+  ],
+  "averaging": [
+    {
+      "for": [
+        "n. 拉平价格； 为取得更高的平均价格而买进或卖出"
+      ],
+      "en": "Averaging helped the investor lower the overall cost of her shares.",
+      "zh": "通过分批买进拉平价格，这位投资者降低了整体持股成本。"
+    }
+  ],
+  "DP": [
+    {
+      "for": [
+        "abbr. 付款交单（documents against payment）；数据处理（data processing）"
+      ],
+      "en": "The exporter agreed to ship the goods on DP terms.",
+      "zh": "出口商同意按付款交单条件发货。"
+    }
+  ],
+  "PA": [
+    {
+      "for": [
+        "n. 有线广播系统；扩音系统"
+      ],
+      "en": "Please announce the meeting change over the PA this afternoon.",
+      "zh": "请今天下午用广播系统通知会议变动。"
+    }
+  ],
+  "XD": [
+    {
+      "for": [
+        "n. 无息股"
+      ],
+      "en": "The shares went XD today, so new buyers miss the dividend.",
+      "zh": "这只股票今天除息，新买家拿不到本次股息。"
+    }
+  ],
+  "flanker": [
+    {
+      "for": [
+        "n. 侧翼品牌；侧翼队员"
+      ],
+      "en": "The company launched a flanker to protect its leading soap brand.",
+      "zh": "公司推出了一个侧翼品牌，以保护其主打香皂品牌。"
+    }
+  ],
+  "ailing": [
+    {
+      "for": [
+        "adj. 生病的；境况不佳的，不景气的"
+      ],
+      "en": "The new manager was hired to rescue the ailing company.",
+      "zh": "公司聘请了新经理来挽救这家不景气的企业。"
+    }
+  ],
+  "allotment": [
+    {
+      "for": [
+        "n. 配股； 分派， 分配； 分配额"
+      ],
+      "en": "Shareholders will receive their allotment of new shares next week.",
+      "zh": "股东们下周将收到分配给他们的新股。"
+    }
+  ],
+  "anaemic": [
+    {
+      "for": [
+        "adj. 贫血的，患贫血症的；无活力的"
+      ],
+      "en": "Investors are worried about the company's anaemic sales growth.",
+      "zh": "投资者担心该公司销售增长乏力。"
+    }
+  ],
+  "walk-out": [
+    {
+      "for": [
+        "n. 罢工"
+      ],
+      "en": "Factory staff staged a walk-out after pay talks with management failed.",
+      "zh": "与管理层的薪资谈判破裂后，工厂员工举行了罢工。"
+    }
+  ],
+  "watered": [
+    {
+      "for": [
+        "adj. 掺水的；洒了水的；（股票）虚增的"
+      ],
+      "en": "Investors lost heavily after buying watered stock in the failing company.",
+      "zh": "投资者购买了这家濒临倒闭公司的虚增股票后损失惨重。"
+    },
+    {
+      "for": [
+        "adj. 空头发行的； 掺水的； 虚增的"
+      ],
+      "en": "Investors lost heavily after buying watered stock in the failing company.",
+      "zh": "投资者购买了这家濒临倒闭公司的虚增股票后损失惨重。"
+    }
+  ],
+  "welsh": [
+    {
+      "for": [
+        "vi. 赖账；不守诺言"
+      ],
+      "en": "No honest trader would welsh on a debt to a supplier.",
+      "zh": "诚实的商人绝不会赖掉欠供应商的账。"
+    }
+  ],
+  "gearing": [
+    {
+      "for": [
+        "n. 联动比率， 资本与负债比率"
+      ],
+      "en": "High gearing makes the company more vulnerable to rising interest rates.",
+      "zh": "高负债比率使公司更容易受到利率上升的冲击。"
+    },
+    {
+      "for": [
+        "n. 资本负债比率；杠杆比率；传动装置"
+      ],
+      "en": "High gearing makes the company more vulnerable to rising interest rates.",
+      "zh": "高负债比率使公司更容易受到利率上升的冲击。"
+    }
+  ],
+  "gilt": [
+    {
+      "for": [
+        "n. 金边证券（英国政府债券）；镀金层；adj. 镀金的"
+      ],
+      "en": "Many pension funds buy gilts because they offer a steady income.",
+      "zh": "许多养老基金购买英国政府债券，因为其收益稳定。",
+      "form": "gilts"
+    }
+  ],
+  "giveaway": [
+    {
+      "for": [
+        "n. 赠品；免费样品；露馅的事；adj. 赠送的；极便宜的"
+      ],
+      "en": "The store handed out tote bags as a giveaway to shoppers.",
+      "zh": "这家商店向顾客派发手提袋作为赠品。"
+    }
+  ],
+  "ballooning": [
+    {
+      "for": [
+        "n. 股票上涨； 非法操作价格"
+      ],
+      "en": "Regulators are investigating the sudden ballooning of the company's share price.",
+      "zh": "监管机构正在调查该公司股价的突然暴涨。"
+    }
+  ],
+  "ballpark": [
+    {
+      "for": [
+        "n. 棒球场；大致范围；adj. 大约的"
+      ],
+      "en": "Can you give me a ballpark figure for the renovation costs?",
+      "zh": "你能给我一个装修费用的大概数字吗？"
+    }
+  ],
+  "abate": [
+    {
+      "for": [
+        "v. 减价， 还价； 减少； 降低"
+      ],
+      "en": "The seller agreed to abate the price because of minor damage.",
+      "zh": "由于货物有轻微损坏，卖方同意降价。"
+    }
+  ],
+  "abatement": [
+    {
+      "for": [
+        "n. 冲销； 降低； 打折扣； 负税， 减税"
+      ],
+      "en": "The city offered a five-year tax abatement to attract new factories.",
+      "zh": "该市提供五年减税优惠，以吸引新工厂落户。"
+    }
+  ],
+  "acceptor": [
+    {
+      "for": [
+        "n. 受体；接受者；承兑人"
+      ],
+      "en": "As acceptor, the bank must pay the bill when it matures.",
+      "zh": "作为承兑人，银行必须在汇票到期时付款。"
+    }
+  ],
+  "accommodator": [
+    {
+      "for": [
+        "n. 调解人"
+      ],
+      "en": "A retired judge served as accommodator between the two disputing firms.",
+      "zh": "一位退休法官担任两家争议公司之间的调解人。"
+    },
+    {
+      "for": [
+        "n. 贷款人"
+      ],
+      "en": "The bank acted as accommodator, giving the firm a short-term loan.",
+      "zh": "银行充当贷款人，向该公司提供了一笔短期贷款。"
+    }
+  ],
+  "placing": [
+    {
+      "for": [
+        "n. （股票的）配售；名次；放置"
+      ],
+      "en": "The company raised new capital through a placing of shares.",
+      "zh": "该公司通过配售股份筹集了新资本。"
+    }
+  ],
+  "liquid": [
+    {
+      "for": [
+        "adj. 液体的， 液态的； 清澈的， 晶莹的； 流畅的； 易换为现金的， 易兑现的；n. 液体"
+      ],
+      "en": "The firm holds liquid assets such as cash and government bonds.",
+      "zh": "这家公司持有现金和政府债券等易变现资产。"
+    }
+  ],
+  "inflate": [
+    {
+      "for": [
+        "v. 使充气，膨胀；抬高（物价），使通货膨胀"
+      ],
+      "en": "Heavy government spending could inflate prices across the economy.",
+      "zh": "政府的巨额开支可能会抬高整个经济体的物价。"
+    }
+  ],
+  "rider": [
+    {
+      "for": [
+        "n. 追加条款， 附则； 骑马人， 搭乘人"
+      ],
+      "en": "The contract includes a rider covering penalties for late delivery.",
+      "zh": "合同中有一项关于延迟交货罚款的附加条款。"
+    }
+  ],
+  "contraction": [
+    {
+      "for": [
+        "n. 缩紧"
+      ],
+      "en": "The sharp contraction in credit hurt many small businesses.",
+      "zh": "信贷急剧紧缩使许多小企业受到打击。"
+    }
+  ],
+  "enclosure": [
+    {
+      "for": [
+        "n. 附件； 围住； 圈地； 围墙"
+      ],
+      "en": "Please check the price list included as an enclosure with this letter.",
+      "zh": "请查看随本函附上的价格表。"
+    }
+  ],
+  "inroad": [
+    {
+      "for": [
+        "n. 侵袭；（对市场等的）进入，打入"
+      ],
+      "en": "The company has made significant inroads into the Asian market.",
+      "zh": "该公司在打入亚洲市场方面取得了重大进展。",
+      "form": "inroads"
+    }
+  ],
+  "transmission": [
+    {
+      "for": [
+        "n. 传输，发送；（汽车的）变速器"
+      ],
+      "en": "The new system ensures secure transmission of financial data between branches.",
+      "zh": "新系统确保各分行之间财务数据的安全传输。"
+    }
+  ],
+  "founding": [
+    {
+      "for": [
+        "adj. 创办的；发起的；n. 创立"
+      ],
+      "en": "The founding members of the company still attend board meetings.",
+      "zh": "公司的创始成员至今仍出席董事会会议。"
+    }
+  ],
+  "breakage": [
+    {
+      "for": [
+        "n. 破损， 损耗量"
+      ],
+      "en": "The insurance policy covers breakage of goods during transit.",
+      "zh": "该保单涵盖货物在运输途中的破损。"
+    }
+  ],
+  "broke": [
+    {
+      "for": [
+        "adj. 破产的， 一文不名的"
+      ],
+      "en": "The company went broke after losing its biggest client.",
+      "zh": "这家公司失去最大客户后破产了。"
+    }
+  ],
+  "buoyant": [
+    {
+      "for": [
+        "adj. 漂浮的； 有浮力的； 看涨的"
+      ],
+      "en": "Share prices remained buoyant despite fears of an economic slowdown.",
+      "zh": "尽管人们担心经济放缓，股价依然坚挺看涨。"
+    }
+  ],
+  "launder": [
+    {
+      "for": [
+        "vt. 洗（黑钱）；洗熨（衣物）"
+      ],
+      "en": "The gang used a restaurant to launder money from illegal sales.",
+      "zh": "该团伙利用一家餐馆清洗非法销售所得的钱款。"
+    }
+  ],
+  "leaver": [
+    {
+      "for": [
+        "n. 离职者"
+      ],
+      "en": "Every leaver is asked to attend an exit interview with HR.",
+      "zh": "每位离职员工都要参加人力资源部的离职面谈。"
+    }
+  ],
+  "mature": [
+    {
+      "for": [
+        "v. 到期；成熟，长成；adj. 熟的， 成熟的； 成年人的； 深思熟虑的， 慎重的； 到期的， 应支付的"
+      ],
+      "en": "The bond will mature in five years, repaying investors in full.",
+      "zh": "这只债券将在五年后到期，届时向投资者全额偿付。"
+    }
+  ],
+  "meltdown": [
+    {
+      "for": [
+        "n. 彻底垮台；（股市）暴跌；（核反应堆）熔毁"
+      ],
+      "en": "Investors lost billions during the stock market meltdown last year.",
+      "zh": "去年股市暴跌期间，投资者损失了数十亿资金。"
+    }
+  ],
+  "actuals": [
+    {
+      "for": [
+        "n. 现货， 实货"
+      ],
+      "en": "The firm trades both futures contracts and actuals such as copper.",
+      "zh": "该公司既做期货合约交易，也做铜等现货交易。"
+    }
+  ],
+  "below-the-line": [
+    {
+      "for": [
+        "adj. 线下的（指广告以外的促销活动）；（会计）线下项目的"
+      ],
+      "en": "Coupons and free samples are typical below-the-line promotional activities.",
+      "zh": "优惠券和免费样品是典型的线下促销活动。"
+    }
+  ],
+  "benefits": [
+    {
+      "for": [
+        "n. 福利；利益；好处"
+      ],
+      "en": "The company offers generous benefits, including health insurance and pensions.",
+      "zh": "公司提供优厚的福利，包括医疗保险和养老金。"
+    }
+  ],
+  "dominant": [
+    {
+      "for": [
+        "adj. 领导地位的； 占优势的， 支配的， 统治的； 居高临下的， 高耸的"
+      ],
+      "en": "The firm holds a dominant position in the software market.",
+      "zh": "该公司在软件市场占据主导地位。"
+    }
+  ],
+  "reorganize": [
+    {
+      "for": [
+        "vt. 重组；改组；整顿；vi. 改组"
+      ],
+      "en": "The board plans to reorganize the company to cut costs.",
+      "zh": "董事会计划对公司进行重组以削减成本。"
     }
   ]
 }

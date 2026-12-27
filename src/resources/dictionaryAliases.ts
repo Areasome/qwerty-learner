@@ -163,9 +163,13 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['Go 语言'], tags: ['golang'] },
   { words: ['数据库'], tags: ['SQL'] },
   { words: ['信奥', '信息学竞赛', '算法竞赛'], ids: ['oi-xcpc'] },
+  { words: ['PyTorch', 'Pandas', 'NumPy', 'FastAPI', 'Python API', '数据分析'], ids: ['python-data-ai-api'] },
+  { words: ['求职', '面试', '谈薪', '职场晋升', 'STAR', '行为面'], ids: ['job-interview-career'] },
+  { words: ['跨境电商', '出海', '亚马逊', 'Amazon', 'Shopify', '独立站', 'FBA', 'ROAS'], ids: ['cross-border-ecommerce'] },
 
   // 其他语言
   { words: ['日语', '日文', 'JLPT', '日语能力考', 'riyu'], categories: ['日语学习'] },
+  { words: ['日剧', '日漫', '二次元', '日本生活', '日语口语', '租房日语'], ids: ['ja-anime-daily-spoken'] },
   ...['一', '二', '三', '四', '五'].map((level, index) => ({
     words: [`日语${level}级`, `日语 N${index + 1}`],
     text: new RegExp(`N${index + 1}`),

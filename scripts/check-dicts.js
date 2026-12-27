@@ -337,13 +337,30 @@ const jaHasWord = (sentence, notation) => {
   })
 }
 
-/** Valid "name\tnotation" keys across all non-kana Japanese dictionaries. */
+/** Valid "name\tnotation" keys and meaningKeys across all non-kana Japanese dictionaries. */
 const japaneseWordKeys = new Set()
+const japaneseWordMeanings = new Map()
 listJapaneseDictionaries().forEach(({ url }) =>
   readWords(url).forEach((word) => {
-    if (word?.name && word?.notation) japaneseWordKeys.add(jaWordKey(word))
+    if (word?.name && word?.notation) {
+      const key = jaWordKey(word)
+      japaneseWordKeys.add(key)
+      japaneseWordMeanings.set(key, (japaneseWordMeanings.get(key) ?? new Set()).add(meaningKey(word.trans)))
+    }
   }),
 )
+
+const checkJapaneseEntry = (position, notation, entry) => {
+  const { ja, zh } = entry
+  if (typeof ja !== 'string' || !ja.trim() || typeof zh !== 'string' || !zh.trim()) {
+    errors.push(`${position} is incomplete`)
+  } else {
+    if (!/[\u3040-\u30ff\u4e00-\u9fff]/.test(ja)) errors.push(`${position} has no Japanese text`)
+    if (!/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} has no Chinese translation`)
+    if (!jaHasWord(ja, notation)) errors.push(`${position} does not contain ${notation}: ${ja}`)
+  }
+  checkNoteFields(position, entry, false)
+}
 
 Object.entries(readJson(JA_LIBRARY)).forEach(([key, entry]) => {
   const position = `the Japanese example of ${key} in ${JA_LIBRARY}`
@@ -358,15 +375,21 @@ Object.entries(readJson(JA_LIBRARY)).forEach(([key, entry]) => {
     errors.push(`${position} is not an object`)
     return
   }
-  const { ja, zh } = entry
-  if (typeof ja !== 'string' || !ja.trim() || typeof zh !== 'string' || !zh.trim()) {
-    errors.push(`${position} is incomplete`)
-  } else {
-    if (!/[\u3040-\u30ff\u4e00-\u9fff]/.test(ja)) errors.push(`${position} has no Japanese text`)
-    if (!/[\u4e00-\u9fff]/.test(zh)) errors.push(`${position} has no Chinese translation`)
-    if (!jaHasWord(ja, notation)) errors.push(`${position} does not contain ${notation}: ${ja}`)
+  checkJapaneseEntry(position, notation, entry)
+  if (entry.other !== undefined) {
+    if (!Array.isArray(entry.other) || entry.other.length === 0) {
+      errors.push(`${position} has an invalid other list`)
+    } else {
+      const mks = entry.other.flatMap((o) => o.for.map(meaningKey))
+      if (new Set(mks).size !== mks.length) errors.push(`${position} lists an override meaning twice`)
+      entry.other.forEach((other) => {
+        other.for
+          .filter((text) => !japaneseWordMeanings.get(key)?.has(meaningKey(text)))
+          .forEach((text) => errors.push(`${position} override is for a meaning that no Japanese dictionary has: ${text}`))
+        checkJapaneseEntry(position, notation, other)
+      })
+    }
   }
-  checkNoteFields(position, entry, false)
 })
 
 /** Valid lowercased word names across English and Coder dictionaries. */

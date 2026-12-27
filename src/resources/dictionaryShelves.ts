@@ -1063,7 +1063,7 @@ export const dictionaryTabs: DictionaryTab[] = [
       },
       {
         name: '生活 · 场景',
-        items: ['travel-survival-english', 'study-abroad-campus-life', 'health-clinic-fitness'],
+        items: ['travel-survival-english', 'study-abroad-campus-life', 'health-clinic-fitness', 'job-interview-career'],
       },
       {
         name: '短语 · 句型',
@@ -1081,6 +1081,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'finance-accounting-core',
           'product-design-growth',
           'legal-contracts-compliance',
+          'cross-border-ecommerce',
           'itVocabulary',
           'archVocabulary',
           'Geophysics1988',
@@ -1107,6 +1108,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'tech-interview-system-design',
           'modern-dev-cli',
           'typescript-react-api',
+          'python-data-ai-api',
           'modern-sql-databases',
           'security-devsecops-arch',
           'linuxCommand',
@@ -1250,6 +1252,7 @@ export const dictionaryTabs: DictionaryTab[] = [
           'ja-travel-survival',
           'ja-it-workplace',
           'ja-onomatopoeia-300',
+          'ja-anime-daily-spoken',
           'japanese001-zh',
           'japanese001',
         ],

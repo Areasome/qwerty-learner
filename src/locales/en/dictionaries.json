@@ -2446,6 +2446,22 @@
     "security-devsecops-arch": {
       "name": "Security, DevSecOps & architecture",
       "description": "364 engineering terms covering auth, Web security, cryptography, cloud security, and resilience"
+    },
+    "python-data-ai-api": {
+      "name": "Python stdlib, Data & AI core APIs",
+      "description": "398 high-frequency APIs across Python stdlib, NumPy, Pandas, PyTorch, FastAPI, and Hugging Face"
+    },
+    "job-interview-career": {
+      "name": "Job interviews & career growth",
+      "description": "308 workplace expressions for self-introductions, STAR interviews, leadership, executive updates, and compensation"
+    },
+    "cross-border-ecommerce": {
+      "name": "Cross-border e-commerce & DTC",
+      "description": "327 practical terms for storefronts, paid ads ROAS, retention, supply chain, Amazon FBA, and global compliance"
+    },
+    "ja-anime-daily-spoken": {
+      "name": "Japanese anime, drama & daily life",
+      "description": "362 authentic spoken Japanese expressions for reactions, casual talk, renting, clinics, banks, and everyday living"
     }
   },
   "shelves": {
