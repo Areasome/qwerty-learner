@@ -27,6 +27,7 @@ import {
   touchKey,
   touchKeys,
   typePhoneWord,
+  waitForResults,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -611,14 +612,14 @@ test('the results lead on: from memory, only the missed words, again and to the 
     await expect(results.getByRole('button', { name })).toBeInViewport()
 
   // A thumb that was still typing does not choose anything.
-  await page.waitForTimeout(600)
+  await waitForResults(page)
   await results.getByRole('button', { name: '默写本章' }).click()
   await expect.poll(() => readPhoneWord(page)).toBe('______')
   await touchKeys(page, 'cancel')
   await touchKeys(page, 'remotq')
   // From memory, a wrong letter starts the word over.
   await touchKeys(page, 'remote')
-  await page.waitForTimeout(600)
+  await waitForResults(page)
   await results.getByRole('button', { name: '再练这 1 个词' }).click()
   await expect(results).toBeHidden()
   await touchKeys(page, 'remote')
