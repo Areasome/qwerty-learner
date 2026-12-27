@@ -370,4 +370,10 @@ export const dictionaryAliases: DictionaryAlias[] = [
   { words: ['日本旅游', '日本旅行', '旅日', '旅行日语'], ids: ['ja-travel-survival'] },
   { words: ['日本IT', '日本职场', '日语敬语', '商务日语', '对日开发'], ids: ['ja-it-workplace'] },
   { words: ['拟声词', '拟态词', '拟声拟态词', 'オノマトペ'], ids: ['ja-onomatopoeia-300'] },
+  { words: ['旅行英语', '出国旅游', '机场', '点餐', '自由行'], ids: ['travel-survival-english'] },
+  { words: ['留学生活', '校园英语', '海外租房', '实习求职'], ids: ['study-abroad-campus-life'] },
+  { words: ['看病英语', '就医', '健身英语', '诊所', '医保'], ids: ['health-clinic-fitness'] },
+  { words: ['外刊', '经济学人', '习语', '播客英语', 'Economist'], ids: ['global-media-idioms'] },
+  { words: ['SQL', 'PostgreSQL', '数据库', '窗口函数', 'MySQL'], ids: ['modern-sql-databases', 'sql-lower-case', 'sql-upper-case'] },
+  { words: ['网络安全', '信息安全', 'DevSecOps', '零信任', 'OAuth', '架构'], ids: ['security-devsecops-arch'] },
 ]

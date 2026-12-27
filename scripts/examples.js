@@ -21,6 +21,11 @@ const PHRASE_DICT_IDS = new Set([
   'finance-accounting-core',
   'product-design-growth',
   'legal-contracts-compliance',
+  'travel-survival-english',
+  'study-abroad-campus-life',
+  'health-clinic-fitness',
+  'global-media-idioms',
+  'security-devsecops-arch',
 ])
 
 const listEnglishDictionaries = () => listDictionaries().filter(({ language }) => language === 'en')
