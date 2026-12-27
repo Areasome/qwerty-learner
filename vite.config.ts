@@ -27,7 +27,7 @@ const introductionPlugin = (): PluginOption => ({
 // https://vitejs.dev/config/
 export default defineConfig(async ({ mode }) => {
   const latestCommitHash = await new Promise<string>((resolve) => {
-    return getLastCommit((err, commit) => (err ? 'unknown' : resolve(commit.shortHash)))
+    return getLastCommit((err, commit) => resolve(err ? 'unknown' : commit.shortHash))
   })
   return {
     plugins: [
