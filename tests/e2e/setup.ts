@@ -67,6 +67,26 @@ export const test = base.extend<Fixtures>({
   ],
 
   page: async ({ page }, use, testInfo) => {
+    // What the page gets to know, in order. It only listens.
+    await page.addInitScript(() => {
+      const log: string[] = []
+      ;(window as any).__log = log
+      const say = (what: string, element: EventTarget | null) => {
+        const field = element as HTMLInputElement
+        if (!(field instanceof HTMLInputElement)) return
+        log.push(`${performance.now().toFixed(1)} ${what} ${field.getAttribute('aria-label')} [${field.value}] ${field.selectionStart},${field.selectionEnd}`)
+        if (log.length > 60) log.shift()
+      }
+      for (const type of ['focusin', 'focusout', 'beforeinput', 'textInput', 'input', 'select', 'change'])
+        window.addEventListener(type, (event) => say(`${type} ${(event as InputEvent).inputType ?? ''}`, event.target), true)
+      window.addEventListener('input', (event) => say('input end', event.target))
+      document.addEventListener('selectionchange', () => say('selectionchange', document.activeElement))
+      new MutationObserver((changes) => changes.forEach(({ target, attributeName }) => say(`attribute ${attributeName}`, target))).observe(document, {
+        attributes: true,
+        subtree: true,
+        attributeFilter: ['value', 'class', 'aria-invalid'],
+      })
+    })
     await page.addInitScript(() => {
       const store = (key: string, value: unknown) => localStorage.setItem(key, JSON.stringify(value))
       store('currentDict', 'cet4')
@@ -115,6 +135,8 @@ export const test = base.extend<Fixtures>({
             hasFocus: document.hasFocus(),
             visible: document.visibilityState,
             now: performance.now(),
+            log: (window as any).__log.splice(0),
+            files: performance.getEntriesByType('resource').filter((e) => e.name.includes('word-library')).map((e) => `${e.name.split('/').pop()} ${e.startTime.toFixed(1)}-${(e as PerformanceResourceTiming).responseEnd.toFixed(1)}`),
             fields: [...document.querySelectorAll('input,textarea')].map((e) => {
               const field = e as HTMLInputElement
               const props = Object.entries(field).find(([key]) => key.startsWith('__reactProps'))?.[1] as { value?: string } | undefined

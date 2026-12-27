@@ -3,19 +3,30 @@ on:
   push:
     branches: ['test/import-fill']
 jobs:
-  gap:
+  probe:
     runs-on: ubuntu-latest
     container:
       image: mcr.microsoft.com/playwright:v1.65.1-resolute
       options: --user 1001 --ipc=host
-    timeout-minutes: 20
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        browser: [webkit, firefox]
+        run: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: yarn }
       - run: yarn install --frozen-lockfile
-      - run: yarn playwright test -c gap.config.ts --project ${{ matrix.browser }} --workers 4
+      - run: yarn build
+      - shell: bash
+        run: |
+          (yarn vite preview --host 127.0.0.1 --port 4173 --strictPort &)
+          sleep 5
+          end=$((SECONDS + 600)); n=0; found=0
+          while [ $SECONDS -lt $end ] && [ $found -lt 2 ]; do
+            n=$((n + 1))
+            CI= yarn -s playwright test hotkeys import-dict import-excel --project webkit --workers 2 --retries 0 --trace off --reporter line 2>&1 | grep -aE "PROBE|^ +[0-9]+ (passed|failed)" | tee out || true
+            if grep -q 'after a key' out; then found=$((found + 1)); fi
+          done
+          echo "LOOPS $n"
