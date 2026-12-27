@@ -12,17 +12,19 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        run: [1, 2]
-        kind:
-          - "import-excel import-dict -g 'what is not sure stays|going back asks once' --repeat-each 900 --workers 2"
-          - "import-excel import-dict -g 'what is not sure stays|going back asks once' --repeat-each 901 --workers 4"
-          - "import-excel import-dict own-dict --repeat-each 40 --workers 2"
-          - "import-excel import-dict -g 'what is not sure stays|going back asks once' --repeat-each 902 --workers 2 # busy"
+        run: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20, cache: yarn }
       - run: yarn install --frozen-lockfile
+      - run: yarn build
       - run: |
-          case "${{ matrix.kind }}" in *busy*) for i in 1 2 3 4; do node -e 'for(;;){const a=[];for(let i=0;i<2e5;i++)a.push({i})}' & done;; esac
-          timeout 45m yarn playwright test --project webkit --retries 0 --trace off --reporter line ${{ matrix.kind }}
+          (yarn vite preview --host 127.0.0.1 --port 4173 --strictPort &)
+          sleep 5
+          end=$((SECONDS + 2100)); n=0
+          while [ $SECONDS -lt $end ]; do
+            n=$((n + 1))
+            CI= yarn -s playwright test hotkeys import-dict import-excel --project webkit --workers 2 --retries 0 --trace off --reporter line 2>&1 | grep -aE "PROBE|^ +[0-9]+ (passed|failed)" || true
+          done
+          echo "LOOPS $n"

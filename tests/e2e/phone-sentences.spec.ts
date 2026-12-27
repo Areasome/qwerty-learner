@@ -17,7 +17,6 @@ import {
   typeLine,
   typePhoneWord,
   useVoice,
-  waitForResults,
 } from './phone-helpers'
 import { type Page, expect, test } from './setup'
 
@@ -254,7 +253,7 @@ test('mistakes are hidden the second time, and lead to another try from the resu
   for (const text of [FIRST, SECOND, THIRD]) await typeLine(page, text)
   await expect(phoneResults(page).getByRole('listitem').filter({ hasText: '打错 1 次' })).toHaveCount(1)
   // The finger that has just typed is where the buttons are now.
-  await waitForResults(page)
+  await page.waitForTimeout(500)
   await phoneResults(page).getByRole('button', { name: '再打出错的 1 句' }).tap()
   await typeLine(page, FIRST)
   await expect(phoneResults(page).getByRole('heading', { name: '又打了一遍' })).toBeVisible()

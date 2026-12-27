@@ -1,5 +1,4 @@
 import { type BrowserContext, type Page, test as base, expect } from '@playwright/test'
-import { watch } from './zz-watch'
 import { readFileSync } from 'node:fs'
 
 const silentAudio = readFileSync('tests/e2e/fixtures/silent.m4a')
@@ -68,15 +67,6 @@ export const test = base.extend<Fixtures>({
   ],
 
   page: async ({ page }, use, testInfo) => {
-    const network: string[] = []
-    const started = Date.now()
-    const note = (text: string) => network.push(`${Date.now() - started} ${text}`)
-    page.on('request', (request) => note(`> ${request.url()}`))
-    page.on('requestfinished', (request) => note(`< ${request.url()}`))
-    page.on('requestfailed', (request) => note(`x ${request.url()} ${request.failure()?.errorText}`))
-    page.on('framenavigated', (frame) => note(`navigated ${frame.url()}`))
-    page.on('console', (message) => note(`console ${message.type()} ${message.text().slice(0, 300)}`))
-    await page.addInitScript(watch)
     await page.addInitScript(() => {
       const store = (key: string, value: unknown) => localStorage.setItem(key, JSON.stringify(value))
       store('currentDict', 'cet4')
@@ -113,45 +103,39 @@ export const test = base.extend<Fixtures>({
     })
 
     await use(page)
-
     if (testInfo.status !== testInfo.expectedStatus) {
-      const inPage = await Promise.race([
-        page.evaluate(async () => {
-          const wait = <T>(promise: Promise<T>) =>
-            Promise.race([promise, new Promise<string>((resolve) => setTimeout(() => resolve('no answer'), 3000))]).catch(String)
-          const read = (name: string) =>
-            new Promise<string>((resolve) => {
-              const open = indexedDB.open(name)
-              open.onerror = () => resolve(`error ${open.error}`)
-              open.onblocked = () => resolve('blocked')
-              open.onsuccess = () => {
-                const names = [...open.result.objectStoreNames]
-                const version = open.result.version
-                if (!names.length) return resolve(`version ${version} without tables`)
-                const count = open.result.transaction(names[0]).objectStore(names[0]).count()
-                count.onsuccess = () => resolve(`version ${version} ${names} ${count.result}`)
-              }
-            })
-          return JSON.stringify(
-            {
-              url: location.href,
-              ready: document.readyState,
-              now: performance.now(),
-              text: document.body.innerText.slice(0, 1500),
-              root: document.getElementById('root')?.innerHTML.length,
-              fields: [...document.querySelectorAll('input')].map((input) => `${input.getAttribute('aria-label')}=${input.value}`),
-              databases: await wait(indexedDB.databases()),
-              record: await wait(read('RecordDB')),
-              locks: await wait(navigator.locks.query()),
-              log: (window as unknown as { __log: string[] }).__log?.slice(-80),
-            },
-            null,
-            1,
-          )
-        }),
-        new Promise<string>((resolve) => setTimeout(() => resolve('the page does not answer'), 15000)),
-      ]).catch(String)
-      console.log(`PROBE ${testInfo.title}\n${testInfo.error?.message?.slice(0, 300)}\n${network.slice(-120).join('\n')}\n${inPage}\nPROBE END`)
+      const read = () =>
+        page.evaluate(() => {
+          const name = (e: Element | null) => (e ? `${e.tagName} ${e.getAttribute('aria-label') ?? e.textContent?.slice(0, 20)}` : 'none')
+          const active = document.activeElement
+          return JSON.stringify({
+            url: location.pathname,
+            active: name(active),
+            selection: active instanceof HTMLInputElement ? [active.selectionStart, active.selectionEnd, active.value] : String(getSelection()),
+            hasFocus: document.hasFocus(),
+            visible: document.visibilityState,
+            now: performance.now(),
+            fields: [...document.querySelectorAll('input,textarea')].map((e) => {
+              const field = e as HTMLInputElement
+              const props = Object.entries(field).find(([key]) => key.startsWith('__reactProps'))?.[1] as { value?: string } | undefined
+              const tracker = (field as unknown as { _valueTracker?: { getValue(): string } })._valueTracker
+              return `${field.getAttribute('aria-label')}: dom=${field.value} attribute=${field.getAttribute('value')} props=${props?.value} tracker=${tracker?.getValue()}`
+            }),
+            buttons: [...document.querySelectorAll('button')].map((e) => e.textContent).filter(Boolean),
+          })
+        })
+      const said = [`PROBE ${testInfo.title} | ${testInfo.error?.message?.slice(0, 200).replace(/\s+/g, ' ')}`]
+      try {
+        said.push(await read())
+        await page.keyboard.type('q')
+        said.push(`after a key: ${await read()}`)
+        const field = page.getByRole('textbox', { name: /^(abandon|large) 的释义$/ })
+        await field.fill('第二次', { timeout: 2000 })
+        said.push(`after another fill: ${await read()}`)
+      } catch (error) {
+        said.push(String(error).slice(0, 300))
+      }
+      console.log(said.join('\nPROBE '))
     }
   },
 })
